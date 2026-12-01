@@ -1,6 +1,6 @@
 # Conteúdo — Rota Motores
 
-Adotei uma voz direta e informativa. Defini títulos e descrições individuais no `<head>` de cada página e usei moeda brasileira, quilometragem em km e rótulos em português.
+A voz é direta e informativa. Títulos e descrições individuais estão no `<head>` de cada página. A interface usa a moeda brasileira, quilometragem em km e rótulos em português.
 
 | Página | Título na interface | Mensagem e ação |
 | --- | --- | --- |
@@ -12,7 +12,7 @@ Adotei uma voz direta e informativa. Defini títulos e descrições individuais 
 | Contato | Como podemos ajudar? | Experimente o atendimento da concessionária em uma demonstração local. Ação **Visualizar mensagem**. |
 | Gestão | Gestão de estoque | Cadastre, edite e exclua veículos. Os registros e fotos ficam neste navegador. Ação **Novo veículo**. |
 
-## Mensagens e dados de exemplo que defini
+## Mensagens e dados de exemplo
 
 - Sem resultados no filtro, **Nenhum veículo encontrado.**
 - Ao abrir uma ficha excluída ou um link inválido, a interface orienta voltar ao estoque.
@@ -22,4 +22,4 @@ Adotei uma voz direta e informativa. Defini títulos e descrições individuais 
 - No contato, a prévia fica na página. O endereço com domínio `.example` e o horário são ilustrativos.
 - No rodapé, **Projeto acadêmico · Veículos e valores demonstrativos**.
 
-Defini o estoque inicial com Toyota Corolla GLi, Jeep Renegade Sport, Fiat Argo Drive e Fiat Strada Endurance. Os registros iniciais estão em `site/assets/dados.mjs` e usam fotos ilustrativas licenciadas, com créditos na página Sobre. Os registros inseridos na gestão podem ter foto própria.
+O estoque inicial contém Toyota Corolla GLi, Jeep Renegade Sport, Fiat Argo Drive e Fiat Strada Endurance. Os registros iniciais estão em `site/assets/dados.mjs` e usam fotos ilustrativas licenciadas, com créditos na página Sobre. Os registros inseridos na gestão podem ter foto própria.

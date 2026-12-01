@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Estoque de seminovos — Rota Motores</title>
-  <meta name="description" content="Explore o estoque demonstrativo da Rota Motores. Pesquise modelos, filtre categorias e consulte preço e ficha técnica.">
+  <title>Estoque — Rota Motores</title>
+  <meta name="description" content="Explore nosso catálogo de seminovos inspecionados em Sousa, PB. Filtre por categoria, preço e quilometragem.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -26,10 +26,8 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="css/a2.css?v=a2-2">
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
 
   <!-- Barra de Navegação Global Fixa -->
   <header class="global-nav">
@@ -68,15 +66,17 @@
     <a href="admin.html">Painel de Gestão</a>
   </nav>
 
-  <main id="main-content">
+  <main>
     <!-- Topo da Página (Faixa Branca) -->
-    <section class="section section-compact section-white page-intro">
-      <div class="container"><div class="intro-copy">
-        <span class="section-eyebrow">Explore o estoque</span>
-        <h1 class="text-heading" style="margin-bottom: 12px;">Um carro para cada próximo passo.</h1>
-        <p class="text-body-sm color-mid-gray" style="max-width: 640px;">Use os filtros para encontrar opções para a sua rotina. Compare as informações e abra a ficha do modelo que chamou sua atenção.</p>
-
-      </div><figure class="page-image"><img src="assets/a2/imagem-estoque.webp" alt="Veículos organizados em um showroom iluminado, em cena ilustrativa gerada com IA." width="1672" height="941"><figcaption>Cena ilustrativa gerada com IA.</figcaption></figure></div>
+    <section class="section section-compact section-white page-photo">
+      <div class="container">
+        <span class="section-eyebrow">Catálogo Atualizado</span>
+        <h1 class="text-heading" style="margin-bottom: 12px;">Encontre seu próximo carro</h1>
+        <p class="text-body-sm color-mid-gray" style="max-width: 640px;">
+          Use os filtros para explorar os veículos e abra a ficha do modelo que chamou sua atenção. Todos os carros acompanham histórico de procedência.
+        </p>
+        <p class="photo-note text-caption color-mid-gray"><a href="sobre.html#creditos-fotos" class="hairline-link">Fotos ilustrativas do estoque inicial e créditos</a></p>
+      </div>
     </section>
 
     <!-- Listagem e Filtros (Faixa Canvas) -->
@@ -85,7 +85,7 @@
         <!-- Barra de Filtros -->
         <div class="filter-bar">
           <div>
-            <label for="filtro-busca" class="form-label">Buscar por modelo ou marca</label>
+            <label for="filtro-busca" class="form-label">Buscar modelo ou palavra-chave</label>
             <input type="text" id="filtro-busca" class="form-input" placeholder="Ex: Corolla, Renegade, Flex...">
           </div>
 
@@ -127,7 +127,7 @@
           <div style="font-size: 40px; margin-bottom: 16px;">🔍</div>
           <h3 class="text-subheading" style="margin-bottom: 8px;">Nenhum veículo encontrado.</h3>
           <p class="text-body-sm color-mid-gray" style="max-width: 440px; margin: 0 auto 24px;">
-            Tente outra busca ou limpe os filtros para explorar o estoque.
+            Não encontramos veículos correspondentes aos critérios selecionados. Tente ajustar a busca ou limpar os filtros.
           </p>
           <button id="btn-redefinir" class="btn-pill-primary">Ver todos os veículos</button>
         </div>
@@ -142,7 +142,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Rota Motores</div>
           <p class="text-caption color-mid-gray">
-            Um próximo caminho começa com uma escolha bem informada. Concessionária fictícia em Sousa, PB.
+            Concessionária fictícia de seminovos ambientada em Sousa, PB. Projeto acadêmico de Desenvolvimento de Aplicações Web.
           </p>
         </div>
 
@@ -181,10 +181,10 @@
     </div>
   </footer>
 
-  <script type="module" src="js/nav.mjs?v=a2-2"></script>
+  <script type="module" src="js/nav.mjs"></script>
   <script type="module">
-    import { listarVeiculos } from "./js/db.mjs?v=a2-2";
-    import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-2";
+    import { listarVeiculos } from "./js/db.mjs";
+    import { formatarMoeda, formatarKm } from "./js/formatters.mjs";
 
     let todosVeiculos = [];
 
@@ -252,7 +252,7 @@
       grid.innerHTML = lista.map(v => `
         <div class="card-showcase">
           <div class="card-media">
-            <img src="${v.imagemUrl || 'assets/images/corolla-a2.webp'}" alt="${v.nome}" loading="lazy">
+            <img src="${v.imagemUrl || 'assets/images/corolla.jpg'}" alt="${v.nome}" loading="lazy">
           </div>
           <div class="card-body">
             <span class="card-eyebrow">${v.categoria || 'Seminovo'}</span>

@@ -1,6 +1,6 @@
 # Mapa do site — Rota Motores
 
-Organizei as sete páginas deste mapa da A1 como arquivos HTML independentes dentro de `site/`. No cabeçalho, reuni Início, Estoque, Financiamento, Sobre, Contato e Gestão. Defini o acesso à ficha pelos cards e pelos links da gestão. No rodapé, indiquei o caráter acadêmico e incluí o acesso a Sobre.
+As sete páginas são arquivos HTML independentes dentro de `site/`. O cabeçalho contém Início, Estoque, Financiamento, Sobre, Contato e Gestão. A ficha é alcançada a partir dos cards e dos links na gestão. O rodapé informa o caráter acadêmico e aponta para Sobre.
 
 | Página | Função | Seções e dados | Ação esperada |
 | --- | --- | --- | --- |
@@ -18,4 +18,4 @@ Organizei as sete páginas deste mapa da A1 como arquivos HTML independentes den
 - Gestão → Novo veículo → Salvar → Ficha ou Estoque → Editar → Excluir.
 - Sobre → Estoque ou Gestão. Contato → Estoque.
 
-Compartilhei cabeçalho, rodapé, botões, links, cards, estados vazios, painéis e campos entre as páginas. Adaptei o layout de duas ou três colunas para uma coluna em telas estreitas.
+Componentes compartilhados incluem cabeçalho, rodapé, botões, links, cards, estados vazios, painéis e campos. O layout em duas ou três colunas passa para uma coluna em telas estreitas.

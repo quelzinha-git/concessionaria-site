@@ -4,10 +4,10 @@
  */
 
 export const FOTOS_PADRAO = {
-  Sedan: "assets/images/corolla-a2.webp",
-  SUV: "assets/images/renegade-a2.webp",
-  Hatch: "assets/images/argo-a2.webp",
-  Picape: "assets/images/strada-a2.webp"
+  Sedan: "assets/images/corolla.jpg",
+  SUV: "assets/images/renegade.jpg",
+  Hatch: "assets/images/argo.jpg",
+  Picape: "assets/images/strada.jpg"
 };
 
 export const VEICULOS_INICIAIS = [
@@ -25,7 +25,7 @@ export const VEICULOS_INICIAIS = [
     destaque: true,
     dataCadastro: "2026-11-01T10:00:00.000Z",
     imagemUrl: FOTOS_PADRAO.Sedan,
-    descricao: "Sedã demonstrativo para explorar uma rotina com mais espaço. Compare ano, quilometragem, câmbio e preço na ficha e leve este modelo para a simulação. Os dados são exemplos acadêmicos e não comprovam equipamentos ou condição de um veículo real."
+    descricao: "Veículo sedã com procedência garantida, único dono e revisões rigorosamente em dia realizadas na rede autorizada. Conta com central multimídia integrada, câmera de ré, ar-condicionado digital, sete airbags e assistente de partida em rampa. Interior refinado com acabamento premium e pneus em excelente estado."
   },
   {
     id: 2,
@@ -41,7 +41,7 @@ export const VEICULOS_INICIAIS = [
     destaque: true,
     dataCadastro: "2026-11-02T11:30:00.000Z",
     imagemUrl: FOTOS_PADRAO.SUV,
-    descricao: "SUV demonstrativo para quem deseja comparar opções de uso diário e viagens. Consulte as características cadastradas e experimente diferentes valores de entrada e prazo no simulador. Os dados são exemplos acadêmicos."
+    descricao: "SUV versátil com excelente altura livre do solo, ideal para trânsito urbano e viagens rodoviárias. Equipado com controle eletrônico de estabilidade, tração com seletor de terrenos, volante multifuncional, piloto automático, sensor de ré e conectividade Bluetooth. Laudo pericial cautelar 100% aprovado."
   },
   {
     id: 3,
@@ -57,7 +57,7 @@ export const VEICULOS_INICIAIS = [
     destaque: true,
     dataCadastro: "2026-11-03T09:15:00.000Z",
     imagemUrl: FOTOS_PADRAO.Hatch,
-    descricao: "Hatch demonstrativo para explorar alternativas para o dia a dia. Compare preço, ano, quilometragem e câmbio com os demais modelos da vitrine. Os dados são exemplos acadêmicos e não representam uma oferta comercial."
+    descricao: "Hatch compacto muito econômico para o dia a dia. Direção elétrica progressiva com função City, ar-condicionado de alta eficiência, vidros dianteiros elétricos 'one touch', computador de bordo e sistema multimídia Uconnect com espelhamento sem fio de smartphone. Revisões carimbadas no manual."
   },
   {
     id: 4,
@@ -73,6 +73,6 @@ export const VEICULOS_INICIAIS = [
     destaque: false,
     dataCadastro: "2026-11-04T14:20:00.000Z",
     imagemUrl: FOTOS_PADRAO.Picape,
-    descricao: "Picape demonstrativa para quem busca comparar possibilidades para a rotina e o trabalho. Explore a ficha e uma estimativa de parcelas antes do próximo passo. Os dados são exemplos acadêmicos e não comprovam capacidade ou equipamentos de um veículo real."
+    descricao: "Picape líder de categoria perfeita para conciliar utilidade diária e tarefas com carga. Caçamba ampla com protetor e capota marítima, controle de tração avançado TC+ (E-Locker), suspensão traseira com feixe de molas para suporte de carga, freios ABS off-road e ar-condicionado."
   }
 ];

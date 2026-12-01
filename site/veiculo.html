@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Detalhes do veículo — Rota Motores</title>
-  <meta name="description" content="Consulte preço, características e descrição do veículo demonstrativo e leve a seleção para uma simulação.">
+  <title>Detalhes do Veículo — Rota Motores</title>
+  <meta name="description" content="Confira a ficha técnica completa, quilometragem, fotos e condições de financiamento do veículo seminovo.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -39,10 +39,8 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="css/a2.css?v=a2-2">
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
 
   <!-- Barra de Navegação Global Fixa -->
   <header class="global-nav">
@@ -81,14 +79,14 @@
     <a href="admin.html">Painel de Gestão</a>
   </nav>
 
-  <main id="main-content">
+  <main>
     <!-- Área de Erro / Não Encontrado -->
     <div id="veiculo-nao-encontrado" class="section section-white page-photo" style="display: none; padding: 100px 0; text-align: center;">
       <div class="container-narrow">
         <span class="section-eyebrow">Aviso</span>
         <h1 class="text-heading" style="margin-bottom: 16px;">Veículo não encontrado</h1>
         <p class="text-body color-mid-gray" style="margin-bottom: 32px;">
-          Este registro pode ter sido removido ou o link pode estar incorreto. Volte ao estoque para explorar outras opções.
+          O registro solicitado pode ter sido excluído ou o endereço informado é inválido. Retorne ao estoque para conferir as opções disponíveis.
         </p>
         <a href="estoque.html" class="btn-pill-primary">Voltar ao estoque</a>
       </div>
@@ -120,7 +118,7 @@
           <div style="width: 100%; border-radius: var(--radius-productimages); overflow: hidden; background-color: var(--color-canvas);">
             <img id="veiculo-imagem" alt="" style="width: 100%; max-height: 540px; object-fit: contain;">
           </div>
-          <p id="veiculo-foto-nota" class="photo-note text-caption color-mid-gray" hidden><a href="sobre.html#creditos-fotos" class="hairline-link">Imagem ilustrativa gerada com IA · créditos</a></p><div class="detail-editorial"><img src="assets/a2/imagem-veiculo.webp" alt="Detalhe de acabamento de um interior automotivo genérico, gerado com IA" width="1672" height="941" loading="lazy"><div><span class="section-eyebrow">Uma escolha começa nos detalhes</span><p>Compare as informações da ficha e veja o que faz sentido para a sua rotina. Veículo, imagem de catálogo e valores são demonstrativos.</p><p class="photo-note color-mid-gray">A cena de interior gerada com IA é ilustrativa e não representa os equipamentos deste veículo.</p></div></div>
+          <p id="veiculo-foto-nota" class="photo-note text-caption color-mid-gray" hidden><a href="sobre.html#creditos-fotos" class="hairline-link">Foto ilustrativa e créditos</a></p>
         </div>
       </section>
 
@@ -131,7 +129,7 @@
             
             <!-- Coluna Esquerda: Especificações e Descrição -->
             <div>
-              <h2 class="text-heading-sm" style="margin-bottom: 24px;">O que você precisa saber.</h2>
+              <h2 class="text-heading-sm" style="margin-bottom: 24px;">Ficha Técnica</h2>
               
               <div class="specs-grid">
                 <div class="spec-item">
@@ -173,7 +171,7 @@
               <span class="badge-pill badge-cool" style="margin-bottom: 12px;">Planejamento Financeiro</span>
               <h3 class="text-subheading" style="margin-bottom: 8px;">Gostou deste modelo?</h3>
               <p class="text-body-sm color-mid-gray" style="margin-bottom: 24px;">
-                Explore uma estimativa acadêmica com taxa fictícia de 1,49% ao mês. Ajuste os valores no simulador.
+                Veja uma estimativa real de parcelamento calculada com taxa fixa de 1,49% ao mês.
               </p>
 
               <div style="background-color: var(--color-canvas); border-radius: var(--radius-lg); padding: 18px; margin-bottom: 24px;">
@@ -191,7 +189,7 @@
               </div>
 
               <div style="margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--color-cool-wash); font-size: var(--text-micro); color: var(--color-mid-gray); line-height: 1.4;">
-                Veículo e valores demonstrativos. Consulte a ficha e use o simulador para explorar uma estimativa acadêmica.
+                Garantia de 90 dias de motor e câmbio. Laudo cautelar pericial disponível para consulta.
               </div>
             </div>
 
@@ -208,7 +206,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Rota Motores</div>
           <p class="text-caption color-mid-gray">
-            Um próximo caminho começa com uma escolha bem informada. Concessionária fictícia em Sousa, PB.
+            Concessionária fictícia de seminovos ambientada em Sousa, PB. Projeto acadêmico de Desenvolvimento de Aplicações Web.
           </p>
         </div>
 
@@ -247,11 +245,11 @@
     </div>
   </footer>
 
-  <script type="module" src="js/nav.mjs?v=a2-2"></script>
+  <script type="module" src="js/nav.mjs"></script>
   <script type="module">
-    import { obterVeiculoPorId } from "./js/db.mjs?v=a2-2";
-    import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-2";
-    import { FOTOS_PADRAO } from "./assets/dados.mjs?v=a2-2";
+    import { obterVeiculoPorId } from "./js/db.mjs";
+    import { formatarMoeda, formatarKm } from "./js/formatters.mjs";
+    import { FOTOS_PADRAO } from "./assets/dados.mjs";
 
     async function carregarFicha() {
       const params = new URLSearchParams(window.location.search);
@@ -287,7 +285,7 @@
         const foto = veiculo.imagemUrl || FOTOS_PADRAO[veiculo.categoria] || FOTOS_PADRAO.Sedan;
         const fotoIlustrativa = Object.values(FOTOS_PADRAO).includes(foto);
         imgEl.src = foto;
-        imgEl.alt = fotoIlustrativa ? `Imagem ilustrativa de ${veiculo.nome}, gerada com IA` : veiculo.nome;
+        imgEl.alt = fotoIlustrativa ? `Foto ilustrativa para a ficha de ${veiculo.nome}` : veiculo.nome;
         document.getElementById("veiculo-foto-nota").hidden = !fotoIlustrativa;
 
         document.getElementById("spec-ano").textContent = veiculo.ano || "—";

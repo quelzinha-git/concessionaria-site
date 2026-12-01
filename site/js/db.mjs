@@ -3,8 +3,7 @@
  * Armazena registros de veículos e imagens no navegador.
  */
 
-import { FOTOS_PADRAO, VEICULOS_INICIAIS } from "../assets/dados.mjs?v=a2-2";
-import { DESCRICOES_A1 } from "./conteudo-padrao-a2.mjs?v=a2-2";
+import { FOTOS_PADRAO, VEICULOS_INICIAIS } from "../assets/dados.mjs";
 
 const DB_NAME = "RotaMotoresDB";
 const DB_VERSION = 1;
@@ -13,17 +12,12 @@ const STORE_NAME = "veiculos";
 let dbInstance = null;
 
 const FOTOS_PADRAO_ANTIGAS = new Map(
-  [["corolla", "Sedan"], ["renegade", "SUV"], ["argo", "Hatch"], ["strada", "Picape"]]
-    .flatMap(([arquivo, categoria]) => [
-      [`assets/images/${arquivo}.jpg`, FOTOS_PADRAO[categoria]],
-      [`assets/images/${arquivo}.svg`, FOTOS_PADRAO[categoria]]
-    ])
+  Object.values(FOTOS_PADRAO).map(foto => [foto.replace(/\.jpg$/, ".svg"), foto])
 );
 
 function atualizarFotoPadrao(veiculo) {
   const foto = FOTOS_PADRAO_ANTIGAS.get(veiculo.imagemUrl);
   if (foto) veiculo.imagemUrl = foto;
-  if (Object.hasOwn(DESCRICOES_A1, veiculo.descricao)) veiculo.descricao = DESCRICOES_A1[veiculo.descricao];
   return veiculo;
 }
 

@@ -1,6 +1,4 @@
 # Apple (España) — Style Reference
-
-Registrei esta referência visual para orientar a identidade da A1. Mantive abaixo as descrições, medidas, tokens e exemplos técnicos da referência. Minhas decisões de evolução para a A2 estão em `system-a2.md` e `design-system-a2.md`.
 > Cathedral of white space with whispered headlines. A vast pale hall where massive weight-700 type hangs in the air, tethered only by pastel product colors and a single blue thread.
 
 **Theme:** light
@@ -241,9 +239,7 @@ Apple's visual language is product-first photography: tightly cropped hardware r
 
 Full-bleed sections that stretch edge-to-edge with generous internal padding (~40–80px sides). Content max-width effectively 1200px centered within each band. The hero is a centered stack: eyebrow label, oversized headline, single CTA button, pricing line, then product image filling the lower 60% of the viewport. Sections follow a repeating pattern: heading left-aligned in a band, then either a 2-column feature layout (text-left/image-right or alternating), a 3-column card grid, or a centered visual showcase. Content rhythm is controlled entirely by alternating white/#f5f5f7 backgrounds with 100–120px vertical gaps — no dividers, no cards wrapping features. The global nav is a single 44px sticky bar. Product spec sections use full-width bands with generous internal whitespace, where text sits in narrow columns (~560px) centered against a wider visual area.
 
-## Referência de prompts de componentes
-
-Registrei as cores e os exemplos abaixo como material de consulta da referência.
+## Agent Prompt Guide
 
 Quick Color Reference:
 - Text: #1d1d1f (primary), #707070 (secondary), #474747 (nav)

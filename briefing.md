@@ -1,15 +1,15 @@
 # Briefing — Rota Motores
 
-Desenvolvi este projeto para a disciplina de Desenvolvimento de Aplicações Web do IFPB Campus Sousa, com o tema 9 da lista da turma: Concessionária / Loja de Automóveis.
+Projeto de Desenvolvimento de Aplicações Web do IFPB Campus Sousa. Tema 9 da lista da turma, Concessionária / Loja de Automóveis.
 
 ## 1. Negócio e levantamento
 
-Defini a Rota Motores como uma concessionária fictícia de seminovos ambientada em Sousa, PB. Usei o levantamento do comércio Solânea Construção, apresentado no PDF, como referência metodológica e apliquei ao meu tema o processo de identificar negócio, oferta, público e ações do visitante.
+A Rota Motores é uma concessionária fictícia de seminovos ambientada em Sousa, PB. A referência de levantamento do PDF é o comércio Solânea Construção. O processo de identificar negócio, oferta, público e ações do visitante foi aplicado ao tema da turma.
 
 | Informação | Decisão e origem |
 | --- | --- |
 | Tema | Veículos, cards, detalhes e financiamento. |
-| Entregas adicionais | Incluí CRUD e inserção de imagens para demonstrar a gestão do estoque. |
+| Entregas adicionais | CRUD e inserção de imagens solicitados no pedido. |
 | Identidade e mercado | Marca fictícia. Vitrine de seminovos voltada a quem compara carros antes da compra. |
 | Materiais | PDF didático, imagem da lista de temas e ilustrações vetoriais criadas para a aplicação. |
 | Informações comerciais | Modelos como referência e registros, preços, contatos e condições de exemplo. O contato usa um domínio reservado para exemplos. |
@@ -30,11 +30,11 @@ Defini a Rota Motores como uma concessionária fictícia de seminovos ambientada
 
 ## 4. Objetivos e linguagem
 
-Organizei o fluxo principal para começar em **Explorar estoque**, passar por **Ver detalhes** e terminar em **Simular este veículo**. No fluxo de gestão, defini o início em **Novo veículo** e a conclusão com a conferência do card no catálogo.
+O fluxo principal começa em **Explorar estoque**, passa por **Ver detalhes** e termina em **Simular este veículo**. O fluxo de gestão começa em **Novo veículo** e termina com a conferência do card no catálogo.
 
-Minha proposta de valor é combinar filtro de estoque, ficha e simulação em uma experiência consistente. Adotei frases curtas, rótulos em português do Brasil e avisos explícitos para valores e contatos fictícios. O projeto roda como Static Site e armazena as alterações e imagens no IndexedDB do navegador.
+A proposta de valor é combinar filtro de estoque, ficha e simulação em uma experiência consistente. A comunicação usa frases curtas, rótulos em português do Brasil e avisos explícitos para valores e contatos fictícios. O projeto roda como Static Site e armazena as alterações e imagens no IndexedDB do navegador.
 
-## 5. Critérios de aceitação que defini
+## 5. Critérios de aceitação
 
 1. Navegar entre páginas independentes em computador e celular.
 2. Cadastrar um veículo com foto e encontrá-lo no catálogo após recarregar.

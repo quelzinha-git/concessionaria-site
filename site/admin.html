@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gestão de estoque — Rota Motores</title>
-  <meta name="description" content="Gerencie os registros e as imagens da vitrine demonstrativa da Rota Motores neste navegador.">
+  <title>Gestão de Estoque — Rota Motores</title>
+  <meta name="description" content="Painel de controle local de estoque com CRUD completo e upload de imagens no navegador.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -133,10 +133,8 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="css/a2.css?v=a2-2">
 </head>
 <body>
-  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
 
   <!-- Barra de Navegação Global Fixa -->
   <header class="global-nav">
@@ -179,15 +177,17 @@
     <a href="#" id="mobile-btn-logout" style="color: var(--color-ember);">Encerrar Sessão</a>
   </nav>
 
-  <main id="main-content">
+  <main>
     <!-- Topo da Seção de Gestão (Faixa Branca) -->
-    <section class="section section-compact section-white page-intro">
-      <div class="container"><div class="intro-copy">
+    <section class="section section-compact section-white page-photo">
+      <div class="container">
         <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 20px;">
           <div>
-            <span class="section-eyebrow">Gestão da vitrine</span>
-            <h1 class="text-heading" style="margin-bottom: 8px;">Uma vitrine organizada começa nos detalhes.</h1>
-            <p class="text-body-sm color-mid-gray" style="max-width: 600px;">Cadastre veículos, revise as informações e atualize as imagens que ajudam o visitante a comparar as opções. Os registros e as fotos ficam neste navegador.</p>
+            <span class="section-eyebrow">Painel de Controle Local</span>
+            <h1 class="text-heading" style="margin-bottom: 8px;">Gestão de estoque</h1>
+            <p class="text-body-sm color-mid-gray" style="max-width: 600px;">
+              Cadastre, edite e exclua veículos. Os registros e fotos ficam armazenados neste navegador via IndexedDB.
+            </p>
           </div>
           <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
             <button id="btn-abrir-novo" class="btn-pill-primary">
@@ -200,8 +200,8 @@
         </div>
 
         <!-- Alertas Dinâmicos -->
-        <div id="admin-alerta" role="status" class="alert-notice alert-success" style="display: none; margin-top: 24px;"></div>
-      </div><figure class="page-image"><img src="assets/a2/imagem-admin.webp" alt="Pátio de veículos organizado visto de cima, gerado com IA." width="1672" height="941"><figcaption>Cena ilustrativa gerada com IA.</figcaption></figure></div>
+        <div id="admin-alerta" class="alert-notice alert-success" style="display: none; margin-top: 24px;"></div>
+      </div>
     </section>
 
     <!-- Formulário de Cadastro / Edição (Faixa Canvas) -->
@@ -287,19 +287,19 @@
 
             <div class="form-group">
               <label for="campo-descricao" class="form-label">Descrição Técnica e Opcionais</label>
-              <textarea id="campo-descricao" class="form-textarea" placeholder="Descreva as características e os equipamentos que você conferiu para este registro demonstrativo."></textarea>
+              <textarea id="campo-descricao" class="form-textarea" placeholder="Descreva os itens de série, revisões, laudo cautelar e opcionais do veículo..."></textarea>
             </div>
 
             <!-- Upload e Gerenciamento de Foto -->
             <div class="form-group">
               <label class="form-label">Foto do Veículo (JPEG, PNG ou WebP até 5 MB)</label>
               
-              <div class="upload-dropzone" id="dropzone-foto" role="button" tabindex="0" aria-label="Selecionar foto do veículo">
+              <div class="upload-dropzone" id="dropzone-foto">
                 <div style="font-size: 32px; margin-bottom: 8px;">📷</div>
                 <div class="text-caption font-weight-medium">Clique para selecionar ou arraste uma foto</div>
                 <div class="text-micro color-mid-gray" style="margin-top: 4px;">Formatos aceitos: JPG, PNG, WEBP (Máximo: 5 MB)</div>
+                <input type="file" id="input-arquivo-foto" accept="image/jpeg,image/png,image/webp" style="display: none;">
               </div>
-              <input type="file" id="input-arquivo-foto" accept="image/jpeg,image/png,image/webp" style="display: none;">
 
               <!-- Pré-visualização da Imagem -->
               <div id="container-previa-foto" class="upload-preview">
@@ -308,12 +308,12 @@
 
               <div id="acoes-foto-existente" style="display: none; margin-top: 10px;">
                 <button type="button" id="btn-remover-foto" class="btn-pill-danger btn-pill-sm">
-                  Remover foto e usar imagem padrão
+                  Remover foto e usar ilustração padrão
                 </button>
               </div>
             </div>
 
-            <div id="form-msg-erro" role="alert" class="alert-notice alert-error" style="display: none;"></div>
+            <div id="form-msg-erro" class="alert-notice alert-error" style="display: none;"></div>
 
             <div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 32px;">
               <button type="submit" id="btn-salvar-veiculo" class="btn-pill-primary">
@@ -332,7 +332,7 @@
     <section class="section section-compact section-white">
       <div class="container">
         <div style="display: flex; flex-wrap: wrap; gap: var(--spacing-8); justify-content: space-between; align-items: center; margin-bottom: 20px;">
-          <h2 class="text-subheading" style="font-size: 22px;">Veículos da vitrine.</h2>
+          <h2 class="text-subheading" style="font-size: 22px;">Veículos Registrados</h2>
           <span id="total-registros" class="text-caption color-mid-gray">0 veículos</span>
         </div>
 
@@ -380,7 +380,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Rota Motores</div>
           <p class="text-caption color-mid-gray">
-            Um próximo caminho começa com uma escolha bem informada. Concessionária fictícia em Sousa, PB.
+            Concessionária fictícia de seminovos ambientada em Sousa, PB. Projeto acadêmico de Desenvolvimento de Aplicações Web.
           </p>
         </div>
 
@@ -419,12 +419,12 @@
     </div>
   </footer>
 
-  <script type="module" src="js/nav.mjs?v=a2-2"></script>
+  <script type="module" src="js/nav.mjs"></script>
   <script type="module">
-    import { protegerRotaAdmin, fazerLogout } from "./js/auth.mjs?v=a2-2";
-    import { listarVeiculos, obterVeiculoPorId, salvarVeiculo, excluirVeiculo, restaurarCatalogoPadrao } from "./js/db.mjs?v=a2-2";
-    import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-2";
-    import { FOTOS_PADRAO } from "./assets/dados.mjs?v=a2-2";
+    import { protegerRotaAdmin, fazerLogout } from "./js/auth.mjs";
+    import { listarVeiculos, obterVeiculoPorId, salvarVeiculo, excluirVeiculo, restaurarCatalogoPadrao } from "./js/db.mjs";
+    import { formatarMoeda, formatarKm } from "./js/formatters.mjs";
+    import { FOTOS_PADRAO } from "./assets/dados.mjs";
 
     // 1. Protege rota imediatamente
     protegerRotaAdmin();
@@ -561,7 +561,6 @@
       formBadge.textContent = "Novo Registro";
       formBadge.className = "badge-pill badge-cool";
       formTitulo.textContent = "Cadastrar Novo Veículo";
-      document.getElementById("btn-salvar-veiculo").textContent = "Salvar veículo";
 
       secaoForm.style.display = "block";
       secaoForm.scrollIntoView({ behavior: "smooth" });
@@ -601,7 +600,6 @@
       formBadge.textContent = "Modo Edição";
       formBadge.className = "badge-pill badge-ember";
       formTitulo.textContent = `Editar: ${v.nome}`;
-      document.getElementById("btn-salvar-veiculo").textContent = "Salvar alterações";
 
       secaoForm.style.display = "block";
       secaoForm.scrollIntoView({ behavior: "smooth" });
@@ -615,12 +613,6 @@
 
     // Upload de Imagem
     dropzoneFoto.addEventListener("click", () => inputArquivoFoto.click());
-    dropzoneFoto.addEventListener("keydown", event => {
-      if (event.key === "Enter" || event.key === " ") {
-        event.preventDefault();
-        inputArquivoFoto.click();
-      }
-    });
     
     inputArquivoFoto.addEventListener("change", (e) => {
       const arquivo = e.target.files[0];
@@ -702,7 +694,7 @@
 
       try {
         await salvarVeiculo(dadosParaSalvar);
-        exibirAlerta(campoId.value ? "Alterações salvas." : "Veículo cadastrado. Confira como ele aparece na vitrine.");
+        exibirAlerta(`Veículo "${nome}" salvo com sucesso!`);
         fecharForm();
         await carregarLista();
       } catch (err) {
