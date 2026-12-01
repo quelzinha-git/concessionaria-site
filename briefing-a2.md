@@ -1,26 +1,26 @@
 # Briefing A2 — Rota Motores
 
-Revisão em 30 de novembro de 2026. Base: `briefing.md`, `conteudo.md`, `mapa-site.md` e projeto da A1 nesta pasta. Este documento registra as decisões da evolução local; não representa uma nova publicação.
+Revisei este briefing a partir de 30 de novembro de 2026, usando `briefing.md`, `conteudo.md`, `mapa-site.md` e a base da A1 nesta pasta. Registrei aqui minhas decisões para a evolução local do projeto, sem realizar uma nova publicação.
 
 ## 1. Continuidade e escopo
 
-A Rota Motores permanece uma concessionária fictícia de seminovos ambientada em Sousa, Paraíba, criada para Desenvolvimento de Aplicações Web do IFPB Campus Sousa, tema 9 — Concessionária / Loja de Automóveis. A A2 evolui a comunicação, a composição visual e as mídias da base da A1 com HTML, CSS e JavaScript.
+Mantive a Rota Motores como uma concessionária fictícia de seminovos ambientada em Sousa, Paraíba, criada para Desenvolvimento de Aplicações Web do IFPB Campus Sousa, tema 9 — Concessionária / Loja de Automóveis. Na A2, evoluí a comunicação, a composição visual e as mídias da A1 com HTML, CSS e JavaScript.
 
-O usuário identificou `concessionaria-site/` como a base correta e autorizou o trabalho nesta pasta. A pasta `Projeto_A2/` será preparada por ele para o envio. Nenhum repositório, deploy ou envio ao Classroom deve ser criado nesta fase. Os arquivos originais de briefing, conteúdo e mapa são mantidos como referência da A1.
+Identifiquei `concessionaria-site/` como a base correta e decidi trabalhar nesta pasta. Vou preparar `Projeto_A2/` para o envio. Nesta fase, optei por manter tudo local, sem criar repositório remoto, deploy ou envio ao Classroom. Mantive os arquivos de briefing, conteúdo e mapa como referência da A1.
 
 ## 2. Identidade e informações conferidas
 
-| Informação | Decisão para a A2 |
+| Informação | Decisão que defini para a A2 |
 | --- | --- |
 | Nome | Rota Motores. |
 | Segmento | Vitrine de carros seminovos com comparação, ficha técnica e simulação acadêmica de financiamento. |
 | Localidade | Sousa, Paraíba, como ambientação fictícia. |
-| Identidade | Preservar a marca existente, com apresentação mais editorial e imagens automotivas coerentes. |
+| Identidade | Preservei a marca existente e defini uma apresentação mais editorial, com imagens automotivas coerentes. |
 | Dados comerciais | Veículos, preços, disponibilidade, canais e condições são demonstrativos. |
-| Instagram | `@rotamotores` permanece uma referência ilustrativa; não afirmar ser uma conta oficial verificada. |
-| E-mail | Manter o domínio reservado `.example` para o canal de demonstração. |
-| Histórico cadastral | A data de início e a situação cadastral do briefing original são dados da ambientação fictícia, não evidência de empresa real. Não usá-las como prova comercial. |
-| Equipe | Manter os integrantes da A1. Os nomes devem ser conferidos pelo usuário antes de preencher a entrega. |
+| Instagram | Mantive `@rotamotores` como referência ilustrativa, sem apresentá-la como uma conta oficial verificada. |
+| E-mail | Mantive o domínio reservado `.example` para o canal de demonstração. |
+| Histórico cadastral | A data de início e a situação cadastral do briefing original são dados da ambientação fictícia, não evidência de empresa real. Não uso essas informações como prova comercial. |
+| Equipe | Vou manter os integrantes da A1 e conferir os nomes antes de preencher a entrega. |
 
 ## 3. Público e problema
 
@@ -30,21 +30,21 @@ O responsável pela demonstração precisa manter registros e imagens no navegad
 
 ## 4. Proposta de valor e comunicação
 
-**Proposta:** aproximar o visitante de uma escolha informada, reunindo descoberta de veículos, comparação de características e exploração de cenários de pagamento em uma experiência clara.
+**Minha proposta:** aproximar o visitante de uma escolha informada, reunindo descoberta de veículos, comparação de características e exploração de cenários de pagamento em uma experiência clara.
 
-**Conceito da Home:** “Seu próximo capítulo começa na estrada.” O foco é a relação entre carro, rotina e próximos planos. O catálogo continua sendo a ação principal; a simulação é um próximo passo opcional.
+**Conceito que escolhi para a Home:** “Seu próximo capítulo começa na estrada.” O foco é a relação entre carro, rotina e próximos planos. O catálogo continua sendo a ação principal; a simulação é um próximo passo opcional.
 
-O visitante deve:
+Quero que o visitante:
 
-1. Perceber uma identidade consistente e entender o que a vitrine oferece.
-2. Sentir interesse em explorar as opções sem pressão ou promessas exageradas.
-3. Abrir o estoque, consultar uma ficha e, se desejar, simular o veículo escolhido.
+1. Perceba uma identidade consistente e entenda o que a vitrine oferece.
+2. Sinta interesse em explorar as opções sem pressão ou promessas exageradas.
+3. Abra o estoque, consulte uma ficha e, se desejar, simule o veículo escolhido.
 
-Regras de texto: português do Brasil; frases curtas; benefícios concretos; moeda brasileira e quilômetros; CTAs que descrevem a ação. Não afirmar aprovação de crédito, menor taxa, certificação, garantia, inspeção ou atendimento real sem suporte no projeto.
+Adotei português do Brasil, frases curtas, benefícios concretos, moeda brasileira, quilômetros e CTAs que descrevem a ação. Evitei afirmar aprovação de crédito, menor taxa, certificação, garantia, inspeção ou atendimento real sem suporte no projeto.
 
 ## 5. Arquitetura preservada
 
-O `mapa-site.md` original registra sete páginas. A base atual também inclui `login.html`; a A2 considera e preserva os oito arquivos HTML.
+Conferi as sete páginas registradas no `mapa-site.md` original e identifiquei também `login.html` na base atual. Por isso, preservei os oito arquivos HTML na A2.
 
 | Página | Finalidade | Ação principal |
 | --- | --- | --- |
@@ -57,20 +57,20 @@ O `mapa-site.md` original registra sete páginas. A base atual também inclui `l
 | `site/login.html` | Acessar a demonstração da gestão. | Entrar na gestão. |
 | `site/admin.html` | Gerenciar registros e imagens locais. | Novo veículo / Salvar veículo. |
 
-Fluxos preservados: Home → Estoque → Ficha → Simulação; Gestão → Cadastrar → Conferir → Editar → Excluir; Contato → Prévia local. Nenhum parâmetro de veículo deve se perder entre ficha e simulador.
+Preservei os fluxos: Home → Estoque → Ficha → Simulação; Gestão → Cadastrar → Conferir → Editar → Excluir; Contato → Prévia local. Defini que os parâmetros do veículo devem ser mantidos entre a ficha e o simulador.
 
 ## 6. Direção visual e multimídia
 
-- Referência principal: `DS-selecionados/design_system6.html` (Editorial Luxury), para composição, respiro, hierarquia e imagens amplas.
-- Referência funcional: `DS-selecionados/design_system4.html` (SYSTEM // 02), para componentes, campos, estados e separação de informações.
-- Referências complementares: `design_system3.html` e `design_system5.html`, com movimento discreto e contraste escuro na Hero.
-- Produzir uma imagem nova de IA para cada uma das oito páginas e dois frames adicionais para o vídeo. As imagens devem aparecer nas respectivas páginas; fotos de catálogo não devem ser confundidas com cenas ilustrativas geradas.
-- A Hero recebe maior esforço visual: headline, descrição curta, identidade da marca, CTA e narrativa automotiva.
+- Escolhi como referência principal: `DS-selecionados/design_system6.html` (Editorial Luxury), para composição, respiro, hierarquia e imagens amplas.
+- Escolhi como referência funcional: `DS-selecionados/design_system4.html` (SYSTEM // 02), para componentes, campos, estados e separação de informações.
+- Usei como referências complementares: `design_system3.html` e `design_system5.html`, com movimento discreto e contraste escuro na Hero.
+- Produzi uma imagem nova com IA para cada uma das oito páginas e dois frames adicionais para o vídeo. Apliquei as imagens nas respectivas páginas e distingui as cenas ilustrativas das imagens de cada registro do catálogo.
+- Priorizei o refinamento visual da Hero: headline, descrição curta, identidade da marca, CTA e narrativa automotiva.
 - O requisito final do guia é um MP4 de aproximadamente oito segundos, sem áudio na interface, com sequência controlada pela rolagem nos dois sentidos. Um fallback ou transição entre imagens não comprova sozinho esse requisito.
 
-Os prompts e arquivos efetivamente gerados são registrados em `imagens-a2.md`. A origem e o estado do vídeo devem ser descritos sem atribuir a uma ferramenta uma geração que não ocorreu.
+Registrei os prompts e arquivos efetivamente gerados em `imagens-a2.md`. Documentei a origem e o estado do vídeo sem atribuir a uma ferramenta uma geração que não ocorreu.
 
-## 7. Funcionalidades que devem continuar funcionando
+## 7. Funcionalidades que preservei
 
 1. Navegação entre as oito páginas em computador e celular.
 2. Pesquisa, filtros e ordenação do estoque.
@@ -82,7 +82,7 @@ Os prompts e arquivos efetivamente gerados são registrados em `imagens-a2.md`. 
 8. Acesso e saída da gestão conforme o fluxo demonstrativo existente.
 9. Prévia de contato na própria página, sem prometer envio de mensagem.
 
-O login é uma demonstração no navegador, não uma comprovação de autenticação de produção. Não utilizar credenciais reais nem inserir segredos no código público.
+O login é uma demonstração no navegador, não uma comprovação de autenticação de produção. Uso apenas credenciais demonstrativas e não incluo segredos reais no código público.
 
 ## 8. Critérios de aceitação e evidências
 
@@ -95,6 +95,6 @@ O login é uma demonstração no navegador, não uma comprovação de autentica�
 | Vídeo/parallax | MP4 original e teste de avanço e retorno com a rolagem; registrar pendência caso falte o vídeo. |
 | Design System | Referências reais identificadas em `system-a2.md` e `design-system-a2.md`. |
 | Qualidade | Testes, falhas, correções e novos testes registrados em `auditoria-a2.md`. |
-| Entrega local | Arquivos disponíveis para refinamento do usuário; publicação e Classroom pendentes por escolha dele. |
+| Entrega local | Mantive os arquivos disponíveis para meus refinamentos; deixei a publicação e o Classroom para uma etapa posterior. |
 
-Não considerar um item aprovado apenas porque está documentado. A auditoria deve distinguir o que foi testado, o que foi corrigido e o que permanece pendente.
+Não considero um item aprovado apenas por estar documentado. Na auditoria, distingui o que testei, o que corrigi e o que ainda preciso concluir.

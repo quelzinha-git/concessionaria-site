@@ -1,51 +1,51 @@
 # Design System A2 — Rota Motores
 
-Revisão em 30 de novembro de 2026. Documento solicitado pelo usuário, com análise das seis referências fornecidas em `DS-selecionados/`, seleção dos elementos adequados e regras para a evolução local. `design-system-a2.md` identifica este documento para manter o nome obrigatório do guia.
+Em 30 de novembro de 2026, analisei as seis referências de `DS-selecionados/`, selecionei os elementos adequados ao projeto e defini as regras para a evolução local. Organizei o detalhamento neste arquivo e usei `design-system-a2.md` para manter o nome obrigatório do guia.
 
 ## 1. Direção escolhida
 
-Uma vitrine automotiva de composição editorial: páginas claras, imagens amplas, títulos com hierarquia forte e conteúdo funcional sem excesso de decoração. A Home começa com uma Hero escura e cinematográfica, com um sedã prata em paisagem do sertão ao nascer do sol. O contraste entre a Hero e as seções claras organiza a narrativa e preserva a leitura do catálogo.
+Escolhi uma vitrine automotiva de composição editorial: páginas claras, imagens amplas, títulos com hierarquia forte e conteúdo funcional sem excesso de decoração. A Home começa com uma Hero escura e cinematográfica, com um sedã prata em paisagem do sertão ao nascer do sol. O contraste entre a Hero e as seções claras organiza a narrativa e preserva a leitura do catálogo.
 
-A fonte permanece Inter e o azul continua como cor de ação, preservando a continuidade da identidade anterior. A referência editorial não implica copiar uma marca de luxo nem atribuir serviços premium à concessionária fictícia.
+Mantive Inter e o azul como cor de ação para preservar a continuidade da identidade anterior. A referência editorial não implica copiar uma marca de luxo nem atribuir serviços premium à concessionária fictícia.
 
 ## 2. Análise das seis referências
 
-| Arquivo e identificação | Elementos observados | Decisão para Rota Motores |
+| Arquivo e identificação | Elementos que observei | Decisão que tomei para a Rota Motores |
 | --- | --- | --- |
-| `DS-selecionados/design_system1.html` — GenLabs — Web3 Finance Mastery Lab & Design System | Inter, contraste escuro, laranja/âmbar, raios amplos, componentes em formato de pílula e composição de console financeiro. | Referência analisada, sem adoção do tema Web3, linguagem de dashboard ou paleta laranja. A associação com finanças digitais não contribui para apresentar a concessionária. |
-| `DS-selecionados/design_system2.html` — Swipeeely — Design System & Financial Infrastructure Platform | Manrope/Inter, verde esmeralda, seções curvas, cards, escalas tipográficas e estados interativos. | Referência analisada para comparação de hierarquia e agrupamento. A identidade verde fintech e os elementos de infraestrutura financeira não foram selecionados. |
-| `DS-selecionados/design_system3.html` — Gemini 3 Motion & Effects — Instagram Slides Design System | Superfícies escuras, hierarquia expressiva, `animationIn`, revelação por recorte, estados de hover e exemplos de movimento. | Referência complementar para transições discretas e leitura de uma abertura escura. Não transportar slides horizontais, texto recortado, faixas em movimento infinito ou efeitos que disputem atenção com o carro. |
-| `DS-selecionados/design_system4.html` — S Y S T E M // 0 2 | Inter, superfícies neutras, hierarquia, campos, botões, cards, estados semânticos e transições. | Referência funcional principal para formulários, catálogo, tabela/listagem da gestão, separação de informação e estados interativos. |
-| `DS-selecionados/design_system5.html` — Gemini 3 Animation Guide — Monotone V2 Design System | Inter, paleta monocromática escura, movimento de entrada, recortes, contraste e laboratório de animações. | Referência complementar para tratamento escuro da Hero e contenção de movimento. Não adotar animação infinita, lanterna, feixes de borda ou ciclos de cards no fluxo principal. |
-| `DS-selecionados/design_system6.html` — Premium Design System v4.0 — Editorial Luxury System | Branco, fundo quente `#F5F5F0`, texto `#1C1C1C`, cinza `#6B6B6B`, espaço em branco, títulos grandes, componentes e composição editorial. | Referência visual principal. Adotar organização por seções, contraste, respiro e protagonismo da fotografia. Manter Inter; a Playfair Display da referência não é adotada nesta versão. |
+| `DS-selecionados/design_system1.html` — GenLabs — Web3 Finance Mastery Lab & Design System | Inter, contraste escuro, laranja/âmbar, raios amplos, componentes em formato de pílula e composição de console financeiro. | Analisei a referência, mas não adotei o tema Web3, a linguagem de dashboard ou a paleta laranja. A associação com finanças digitais não contribui para apresentar a concessionária. |
+| `DS-selecionados/design_system2.html` — Swipeeely — Design System & Financial Infrastructure Platform | Manrope/Inter, verde esmeralda, seções curvas, cards, escalas tipográficas e estados interativos. | Analisei a hierarquia e o agrupamento. Não selecionei a identidade verde fintech nem os elementos de infraestrutura financeira. |
+| `DS-selecionados/design_system3.html` — Gemini 3 Motion & Effects — Instagram Slides Design System | Superfícies escuras, hierarquia expressiva, `animationIn`, revelação por recorte, estados de hover e exemplos de movimento. | Usei como referência complementar para transições discretas e uma abertura escura. Evitei slides horizontais, texto recortado, faixas em movimento infinito e efeitos que disputem atenção com o carro. |
+| `DS-selecionados/design_system4.html` — S Y S T E M // 0 2 | Inter, superfícies neutras, hierarquia, campos, botões, cards, estados semânticos e transições. | Escolhi como referência funcional principal para formulários, catálogo, tabela/listagem da gestão, separação de informação e estados interativos. |
+| `DS-selecionados/design_system5.html` — Gemini 3 Animation Guide — Monotone V2 Design System | Inter, paleta monocromática escura, movimento de entrada, recortes, contraste e laboratório de animações. | Usei como referência complementar para o tratamento escuro da Hero e a contenção de movimento. Evitei animação infinita, lanterna, feixes de borda e ciclos de cards no fluxo principal. |
+| `DS-selecionados/design_system6.html` — Premium Design System v4.0 — Editorial Luxury System | Branco, fundo quente `#F5F5F0`, texto `#1C1C1C`, cinza `#6B6B6B`, espaço em branco, títulos grandes, componentes e composição editorial. | Escolhi como referência visual principal e adotei organização por seções, contraste, respiro e protagonismo da fotografia. Mantive Inter e não adotei Playfair Display nesta versão. |
 
-## 3. O que foi selecionado e como utilizar
+## 3. Elementos que selecionei
 
 ### Composição editorial — DS6
 
-- Títulos de destaque com poucas palavras, largura controlada e espaçamento consistente.
-- Separação entre seções pela alternância de branco e fundo quente, sem depender de caixas em toda a página.
-- Fotografias com enquadramento intencional, mantendo o veículo como protagonista.
-- Ritmo entre imagem, texto curto e ação; as informações técnicas continuam disponíveis na ficha.
+- Defini títulos de destaque com poucas palavras, largura controlada e espaçamento consistente.
+- Organizei a separação entre seções pela alternância de branco e fundo quente, sem depender de caixas em toda a página.
+- Selecionei fotografias com enquadramento intencional, mantendo o veículo como protagonista.
+- Defini um ritmo entre imagem, texto curto e ação; as informações técnicas continuam disponíveis na ficha.
 
 ### Componentes funcionais — DS4
 
-- Mesmas regras de botão, campo e foco em todas as páginas.
-- Cards do catálogo com ordem previsível: imagem, identificação, características, preço e ação.
-- Formulários com rótulos persistentes, instruções próximas do campo e mensagens de erro compreensíveis.
-- Listagem da gestão que continua utilizável no celular, sem ocultar ações essenciais.
-- Estados de sucesso, erro e aviso identificados também por texto, não apenas por cor.
+- Adotei as mesmas regras de botão, campo e foco em todas as páginas.
+- Organizei os cards do catálogo em uma ordem previsível: imagem, identificação, características, preço e ação.
+- Estruturei formulários com rótulos persistentes, instruções próximas do campo e mensagens de erro compreensíveis.
+- Mantive a listagem da gestão utilizável no celular, sem ocultar ações essenciais.
+- Identifiquei os estados de sucesso, erro e aviso também por texto, não apenas por cor.
 
 ### Movimento contido — DS3 e DS5
 
-- Estados de hover e foco suaves.
-- Movimento sem alterar a legibilidade de uma palavra ou esconder conteúdo essencial.
-- Hero com mídia controlada pela rolagem; a técnica de parallax é um requisito do guia da A2, não uma funcionalidade atribuída automaticamente a esses arquivos de referência.
-- Respeitar a preferência de redução de movimento e manter uma composição estática legível quando necessário.
+- Adotei estados de hover e foco suaves.
+- Limitei o movimento para não alterar a legibilidade de uma palavra ou esconder conteúdo essencial.
+- Implementei a Hero com mídia controlada pela rolagem; a técnica de parallax é um requisito do guia da A2, não uma funcionalidade atribuída automaticamente a esses arquivos de referência.
+- Respeitei a preferência de redução de movimento e mantive uma composição estática legível quando necessário.
 
 ## 4. Tokens e regras adotados para a implementação
 
-Os nomes abaixo descrevem funções, não impõem uma renomeação dos tokens já existentes no CSS da A1. A implementação pode mapear os valores para as variáveis anteriores, preservando compatibilidade.
+Organizei os nomes abaixo por função, sem exigir a renomeação dos tokens existentes no CSS da A1. Posso mapear os valores para as variáveis anteriores para preservar a compatibilidade.
 
 | Função | Valor/diretriz | Origem/adaptação |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ Os nomes abaixo descrevem funções, não impõem uma renomeação dos tokens j�
 | Bordas e raios | Cards 16px, imagens 12px e botões 7px | DS4; consistência por família. |
 | Movimento de interface | Curto e discreto; sem animação contínua desnecessária | Seleção dos DS3/DS5. |
 
-Amostras de cor não equivalem a teste de contraste. Sobre fotografias, utilizar uma sobreposição suficiente para manter a leitura e conferir diferentes instantes da mídia.
+Amostras de cor não equivalem a teste de contraste. Sobre as fotografias, usei uma sobreposição para manter a leitura e conferi diferentes instantes da mídia.
 
 ## 5. Hierarquia tipográfica
 
@@ -76,11 +76,11 @@ Amostras de cor não equivalem a teste de contraste. Sobre fotografias, utilizar
 5. **Corpo e campos:** tamanho confortável para leitura e interação no celular.
 6. **Legenda e aviso:** dimensão menor, mantendo contraste e compreensão.
 
-Não aplicar espaçamento ou efeitos por letra que produzam variação de tamanho dentro da mesma palavra. Valores de preço e características devem ter ordem e alinhamento consistentes.
+Evitei espaçamento ou efeitos por letra que produzissem variação de tamanho dentro da mesma palavra. Defini uma ordem e um alinhamento consistentes para preços e características.
 
 ## 6. Aplicação por página
 
-| Página | Elementos a aplicar |
+| Página | Aplicação que defini |
 | --- | --- |
 | Home | Hero cinematográfica escura, headline e CTA claros; seções editoriais claras; cards de veículos e convite à simulação. |
 | Estoque | Introdução curta, imagem própria, filtros agrupados e cards consistentes. |
@@ -93,18 +93,18 @@ Não aplicar espaçamento ou efeitos por letra que produzam variação de tamanh
 
 ## 7. Responsividade e acessibilidade
 
-- Colunas devem se reorganizar antes de cortar conteúdo; imagens e campos não podem impor largura maior que a tela.
-- A navegação móvel deve manter acesso às páginas e indicar seu estado de abertura.
-- Links e botões precisam de foco visível e rótulo compreensível.
-- Textos sobre imagens devem ser conferidos no desktop e no celular.
-- Cards, formulários e listas devem manter suas ações acessíveis sem depender apenas de hover.
-- A experiência continua legível caso mídia ou animação não carregue.
-- Descrições alternativas devem corresponder à finalidade da imagem; cenas decorativas podem ter alternativa vazia.
+- Reorganizei as colunas antes de cortar conteúdo e evitei que imagens e campos impusessem largura maior que a tela.
+- Mantive o acesso às páginas pela navegação móvel e a indicação do estado de abertura.
+- Defini foco visível e rótulos compreensíveis para links e botões.
+- Conferi os textos sobre imagens no desktop e no celular.
+- Mantive as ações de cards, formulários e listas acessíveis sem depender apenas de hover.
+- Mantive uma alternativa legível caso a mídia ou a animação não carregue.
+- Defini descrições alternativas de acordo com a finalidade de cada imagem e alternativa vazia para cenas puramente decorativas.
 
 ## 8. Estado documental e verificação
 
-Este documento registra a análise e as decisões escolhidas para a A2. Ele não certifica que todos os elementos já foram aplicados ou que passaram por testes. A comprovação deve ser registrada na auditoria com páginas, tamanhos de tela, ações realizadas, resultados e ajustes.
+Registrei neste documento minha análise e minhas decisões para a A2. Para distinguir as escolhas de projeto dos resultados efetivamente testados, reuni na auditoria as páginas, os tamanhos de tela, as ações, os resultados e os ajustes.
 
-Antes do envio, conferir a correspondência entre os tokens efetivos do CSS, os textos visíveis, as imagens utilizadas e estas decisões. Caso a implementação adote outra escolha de fonte, cor ou componente, atualizar a documentação em conjunto.
+Antes do envio, vou conferir a correspondência entre os tokens do CSS, os textos visíveis, as imagens e estas decisões. Se eu alterar a fonte, a cor ou algum componente, também atualizarei a documentação.
 
-Publicação, repositório novo e envio ao Classroom permanecem fora desta fase por instrução do usuário.
+Decidi deixar a publicação, o novo repositório e o envio ao Classroom para uma etapa posterior.

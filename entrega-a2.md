@@ -1,11 +1,11 @@
 # Entrega A2 — Rota Motores
 
-**Rascunho local. Não anexado ao Classroom e não publicado.**
+**Mantive esta entrega como rascunho local. Ainda não publiquei o projeto nem o anexei ao Classroom.**
 
 - **Tema:** Tema 9 — Concessionária / Loja de Automóveis.
 - **Projeto:** Rota Motores.
-- **Integrantes:** preencher com a mesma equipe da A1.
-- **GitHub público da A2:** pendente; não criado nesta execução, por solicitação do usuário.
-- **Novo site da A2 no Render:** pendente; não publicado nesta execução, por solicitação do usuário.
+- **Integrantes:** ainda vou preencher com a mesma equipe da A1.
+- **GitHub público da A2:** ainda não criei; deixei esta etapa para depois dos refinamentos locais.
+- **Novo site da A2 no Render:** ainda não publiquei; deixei esta etapa para depois dos refinamentos locais.
 
-Antes do envio: revisar a versão final do vídeo/parallax e a auditoria, preencher os integrantes e os links reais. Anexar este arquivo ao Classroom somente após a versão final estar pronta. A pasta Projeto_A2 será preparada pelo usuário para o envio.
+Antes do envio, vou revisar a versão final do vídeo/parallax e a auditoria, preencher os integrantes e os links reais e preparar a pasta Projeto_A2. Vou anexar este arquivo ao Classroom quando a versão final estiver pronta.

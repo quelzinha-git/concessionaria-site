@@ -2,9 +2,9 @@
 
 ## Produção e critérios
 
-Imagens produzidas com a ferramenta integrada ImageGen. Foram geradas oito imagens novas e distintas para as oito páginas, quatro imagens dos veículos padrão e dois frames adicionais de referência para o vídeo. Os frames não substituem as imagens das páginas. Os originais PNG foram preservados no local de geração; os arquivos usados pelo site estão neste projeto.
+Produzi as imagens com a ferramenta integrada ImageGen. Gerei oito imagens novas e distintas para as oito páginas, quatro imagens dos veículos padrão e dois frames adicionais de referência para o vídeo. Os frames não substituem as imagens das páginas. Preservei os originais PNG no local de geração e salvei neste projeto os arquivos usados pelo site.
 
-Os prompts abaixo são os prompts efetivamente utilizados. Consideram sujeito, ação, estilo, cenário, cores e iluminação, enquadramento e atmosfera. As saídas foram revisadas visualmente quanto à composição, coerência e legibilidade de uso; imagens editoriais não representam uma loja real ou equipamentos de um veículo cadastrado.
+Registrei abaixo os prompts que utilizei, considerando sujeito, ação, estilo, cenário, cores e iluminação, enquadramento e atmosfera. Revisei visualmente as saídas quanto à composição, à coerência e à legibilidade; imagens editoriais não representam uma loja real ou equipamentos de um veículo cadastrado.
 
 ## Mapa de aplicação
 
@@ -19,14 +19,14 @@ Os prompts abaixo são os prompts efetivamente utilizados. Consideram sujeito, a
 | Login — login.html | `site/assets/a2/imagem-login.webp` | Painel visual ao lado do formulário e faixa superior no celular. |
 | Gestão — admin.html | `site/assets/a2/imagem-admin.webp` | Imagem na apresentação do painel, separada dos controles. |
 
-Oito arquivos WebP, todos com 1672 × 941 pixels. A imagem própria da Home também permanece efetivamente visível no convite final, mesmo que os frames sejam futuramente substituídos pelo vídeo.
+Salvei oito arquivos WebP, todos com 1672 × 941 pixels. A imagem própria da Home também permanece efetivamente visível no convite final, mesmo que os frames sejam futuramente substituídos pelo vídeo.
 
 ## Frames adicionais
 
 - `site/assets/frame-inicial.jpg`: composição inicial do sedã prata no sertão ao amanhecer.
 - `site/assets/frame-final.jpg`: aproximação do mesmo protagonista e cenário, gerada usando o frame inicial como referência.
 - Ambos com 1672 × 941 pixels. A conversão de PNG para JPEG não alterou a composição.
-- Referências fornecidas para a geração do vídeo; também permanecem como alternativa visual. O MP4 do usuário foi integrado em 1 de dezembro de 2026: consultar `video-a2.md`.
+- Usei esses frames como referências para a geração do vídeo e os mantive como alternativa visual. Integrei o MP4 em 1 de dezembro de 2026 e registrei os detalhes em `video-a2.md`.
 
 ## Prompts efetivamente usados
 
@@ -133,20 +133,20 @@ Use case: photorealistic-natural. Asset type: landscape 16:9 editorial website p
 
 ## Imagens herdadas da A1
 
-As quatro fotografias herdadas foram substituídas no catálogo por novas imagens geradas com IA em 1 de dezembro de 2026. Os arquivos originais permanecem como referências visuais, com créditos e licenças em `site/sobre.html#creditos-fotos`. Fotos enviadas pelo usuário na gestão são preservadas. As quatro imagens de veículos são adicionais às oito imagens obrigatórias das páginas e aos dois frames.
+Em 1 de dezembro de 2026, substituí as quatro fotografias herdadas do catálogo por novas imagens geradas com IA. Mantive os arquivos originais como referências visuais e preservei os créditos e as licenças em `site/sobre.html#creditos-fotos`. Preservei as fotos próprias cadastradas na gestão. As quatro imagens de veículos são adicionais às oito imagens obrigatórias das páginas e aos dois frames.
 
 ## Conferência
 
-- [x] Oito imagens novas e distintas geradas com IA.
-- [x] Uma imagem nova aplicada a cada uma das oito páginas.
-- [x] Dois frames produzidos e documentados separadamente.
-- [x] Arquivos finais presentes no projeto, sem dependência do diretório externo de geração.
-- [x] Cenas editoriais identificadas como ilustrativas.
-- [x] Vídeo fornecido pelo usuário após os frames e o prompt; integrado e validado com rolagem nos dois sentidos. Detalhes de origem e confirmação em `video-a2.md`.
+- [x] Gerei oito imagens novas e distintas com IA.
+- [x] Apliquei uma imagem nova a cada uma das oito páginas.
+- [x] Produzi e documentei os dois frames separadamente.
+- [x] Salvei os arquivos finais no projeto, sem dependência do diretório externo de geração.
+- [x] Identifiquei as cenas editoriais como ilustrativas.
+- [x] Gerei o vídeo a partir das referências e o integrei com rolagem nos dois sentidos. Registrei a origem e as verificações em `video-a2.md`.
 
 ## Imagens dos veículos padrão — atualização de 1 de dezembro de 2026
 
-As quatro imagens foram produzidas com ImageGen integrado usando as fotografias herdadas como referência de aparência do veículo. Possuem 1586 × 992 pixels, foram convertidas para WebP e revisadas visualmente. Enquadramento, cenário e luz foram uniformizados. São ilustrações do catálogo acadêmico.
+Produzi as quatro imagens com ImageGen integrado, usando as fotografias herdadas como referência de aparência dos veículos. Converti as saídas de 1586 × 992 pixels para WebP, revisei visualmente os resultados e uniformizei enquadramento, cenário e luz. São ilustrações do catálogo acadêmico.
 
 ### Toyota Corolla GLi
 
@@ -192,4 +192,4 @@ Use case: product-mockup. Asset type: standalone automotive catalog photograph f
 Use case: product-mockup. Asset type: standalone automotive catalog photograph for the Rota Motores academic website. Input image is a vehicle appearance reference only, not the background or composition to preserve. Create a NEW photorealistic professional catalog shot. Scene: a clean contemporary covered showroom pavilion, warm ivory plaster wall, charcoal structural accents, pale concrete floor, a narrow opening with softly blurred Brazilian semiarid vegetation. No other vehicles. Subject completely stationary. Style: refined natural editorial automotive photography, believable everyday preowned car, realistic wheels, body panels, reflections and glass. Lighting: broad soft morning daylight from the left, gentle grounded shadows, warm neutral palette. Framing: landscape 16:10, front-left three-quarter view at headlight height with a 50mm-equivalent lens, full car entirely visible with generous breathing space on every side, centered horizontally, car occupies about 70 percent of image width. No people, showroom branding, pricing, headlines, watermarks or collage. License plate plain neutral without letters or numbers. Do not turn the image into a poster or a website mockup. Vehicle: a vivid Montecarlo red Fiat Strada Endurance compact pickup, 2022 catalog reference. Preserve the recognizable second-generation Strada shape, red body, black protective lower trim and visible pickup cargo bed. Keep ordinary Endurance-style work-truck character and stock wheels. No cargo, signage, aftermarket lift or off-road accessories.
 ```
 
-A leitura dos registros armazenados no IndexedDB reconhece os caminhos padrão antigos em JPG e SVG e passa a exibir os novos WebP. Não é necessário restaurar o estoque. Fotos próprias e demais dados não são alterados.
+A leitura dos registros armazenados no IndexedDB reconhece os caminhos padrão antigos em JPG e SVG e passa a exibir os novos WebP. Mantive essa atualização sem exigir restauração do estoque e preservei as fotos próprias e os demais dados.

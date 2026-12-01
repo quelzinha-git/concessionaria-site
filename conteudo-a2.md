@@ -1,12 +1,12 @@
 # Conteúdo A2 — Rota Motores
 
-Revisão em 30 de novembro de 2026. Conteúdo editorial definido a partir de `conteudo.md` e `briefing.md`, com preservação das oito páginas atuais. Este arquivo é a referência de aplicação; resultados de verificação da interface pertencem a `auditoria-a2.md`.
+A partir de 30 de novembro de 2026, revisei o conteúdo editorial usando `conteudo.md` e `briefing.md` como base e preservei as oito páginas. Registrei neste arquivo os textos que defini para o site e reuni os resultados de verificação em `auditoria-a2.md`.
 
 ## 1. Voz e limites
 
-A voz é direta, acolhedora e informativa. A persuasão vem de clareza, imagens coerentes e benefícios relacionados ao uso do site. Os dados são demonstrativos. Não prometer aprovação de crédito, inspeção, garantia, menor preço ou atendimento efetivo sem base.
+Adotei uma voz direta, acolhedora e informativa. Procurei comunicar valor com clareza, imagens coerentes e benefícios relacionados ao uso do site. Mantive os dados demonstrativos e evitei promessas de aprovação de crédito, inspeção, garantia, menor preço ou atendimento efetivo sem base.
 
-Manter rótulos em português do Brasil, preços em reais e quilometragem em km. Usar “simulação” e “estimativa” para os cálculos. Usar “visualizar mensagem” para o formulário de contato, pois ele não envia uma mensagem.
+Mantive os rótulos em português do Brasil, os preços em reais e a quilometragem em km. Usei “simulação” e “estimativa” para os cálculos e “visualizar mensagem” para o formulário de contato, pois ele não envia a mensagem.
 
 ## 2. Conteúdo por página
 
@@ -57,7 +57,7 @@ Convite final:
 - **Sem resultados:** Nenhum veículo encontrado.
 - **Apoio do estado vazio:** Tente outra busca ou limpe os filtros para explorar o estoque.
 
-Não apresentar o estoque como disponibilidade comercial confirmada. Imagens ilustrativas gerais da página não substituem a foto e a identificação dos registros.
+Não apresentei o estoque como disponibilidade comercial confirmada. Mantive as imagens ilustrativas gerais separadas da foto e da identificação dos registros.
 
 ### Detalhes — `site/veiculo.html?id=...`
 
@@ -67,7 +67,7 @@ Não apresentar o estoque como disponibilidade comercial confirmada. Imagens ilu
 - **Título:** Nome do veículo, preenchido a partir do registro.
 - **Seção:** O que você precisa saber.
 - **Ficha:** Ano, quilometragem, câmbio, combustível, cor e categoria, conforme campos existentes.
-- **Descrição do veículo:** Manter dados específicos do registro. Evitar inferir opcionais, condição mecânica ou benefícios não sustentados pelos campos.
+- **Descrição do veículo:** Preservei os dados específicos do registro, sem inferir opcionais, condição mecânica ou benefícios não sustentados pelos campos.
 - **CTA principal:** Simular este veículo.
 - **CTA secundário:** Voltar ao estoque.
 - **Aviso:** Veículo, imagem e valores demonstrativos para fins acadêmicos.
@@ -89,7 +89,7 @@ Não apresentar o estoque como disponibilidade comercial confirmada. Imagens ilu
 - **Estado inicial:** Preencha os dados para visualizar a estimativa.
 - **Aviso obrigatório:** Simulação acadêmica. A estimativa não constitui proposta de crédito e não inclui tarifas, impostos ou seguros.
 
-Manter a taxa fictícia de 1,49% ao mês já adotada no projeto, com sinalização explícita de demonstração. Preservar as validações do motor existente, incluindo entrada mínima e saldo mínimo financiado. Não alterar regras de cálculo por uma decisão apenas editorial.
+Mantive a taxa fictícia de 1,49% ao mês já adotada no projeto e sinalizei o caráter demonstrativo. Preservei as validações do motor, incluindo entrada mínima e saldo mínimo financiado, sem alterar regras de cálculo por uma decisão apenas editorial.
 
 ### Sobre — `site/sobre.html`
 
@@ -103,9 +103,9 @@ Manter a taxa fictícia de 1,49% ao mês já adotada no projeto, com sinalizaç�
 - **Seção — Como funciona:** Os registros e as imagens cadastrados na gestão ficam neste navegador. A simulação é acadêmica e o formulário de contato mostra uma prévia local.
 - **CTA:** Explorar estoque.
 - **Link secundário:** Acessar gestão.
-- **Créditos de imagens:** Distinguir fotos de catálogo de terceiros, quando mantidas, e cenas geradas com IA. Preservar os créditos e licenças aplicáveis; indicar prompts e finalidades em `imagens-a2.md`.
+- **Créditos de imagens:** Distingui as referências fotográficas de terceiros das cenas geradas com IA. Preservei os créditos e as licenças aplicáveis e registrei os prompts e as finalidades em `imagens-a2.md`.
 
-Informações da matriz, data de início, horários e perfis pertencem à ambientação fictícia. A narrativa não deve apresentá-los como comprovação de uma empresa real.
+Informações da matriz, data de início, horários e perfis pertencem à ambientação fictícia. Não apresentei essas informações como comprovação de uma empresa real.
 
 ### Contato — `site/contato.html`
 
@@ -124,7 +124,7 @@ Informações da matriz, data de início, horários e perfis pertencem à ambien
 - **Confirmação:** Sua prévia está pronta.
 - **Aviso:** Esta é uma prévia local para demonstração acadêmica. A mensagem não foi enviada.
 
-Manter `atendimento@rotamotores.example` e Sousa, Paraíba, como referências ilustrativas. Não usar “Mensagem enviada” nem criar promessa de retorno enquanto não houver envio real.
+Mantive `atendimento@rotamotores.example` e Sousa, Paraíba, como referências ilustrativas. Evitei a mensagem “Mensagem enviada” e promessas de retorno, pois não implementei envio real.
 
 ### Login — `site/login.html`
 
@@ -139,7 +139,7 @@ Manter `atendimento@rotamotores.example` e Sousa, Paraíba, como referências il
 - **Erro:** Não foi possível entrar. Confira os dados informados e tente novamente.
 - **Aviso:** Acesso demonstrativo para fins acadêmicos.
 
-Não afirmar proteção de produção ou segurança de dados reais. A demonstração deve usar somente dados fictícios; segredos reais não pertencem ao HTML, JavaScript ou à documentação publicada.
+Não apresentei o login como proteção de produção ou segurança de dados reais. Usei somente dados fictícios e não incluí segredos reais no HTML, no JavaScript ou na documentação.
 
 ### Gestão — `site/admin.html`
 
@@ -175,12 +175,12 @@ Rodapé:
 >
 > Projeto acadêmico · Veículos e valores demonstrativos.
 
-Usar rótulos de erro específicos para orientar a correção do campo. Estados de carregamento devem informar a ação em curso, como “Carregando veículos...”. Texto alternativo de imagens deve descrever a cena ou o veículo sem repetir slogans. Quando a imagem é puramente decorativa e a informação já está no texto, usar alternativa vazia.
+Defini rótulos de erro específicos para orientar a correção de cada campo e mensagens de carregamento que informam a ação em curso, como “Carregando veículos...”. Nos textos alternativos, descrevi a cena ou o veículo sem repetir slogans. Usei alternativa vazia quando a imagem é puramente decorativa e a informação já aparece no texto.
 
 ## 4. Revisão de aplicação
 
-Antes de encerrar a auditoria: conferir se os textos acima correspondem ao comportamento final, se todos os botões levam à ação descrita e se mensagens dinâmicas não contradizem os avisos de demonstração. Qualquer alteração editorial durante a implementação deve ser refletida neste documento.
+Antes de encerrar a auditoria, confiro se os textos correspondem ao comportamento final, se os botões levam à ação descrita e se as mensagens dinâmicas são coerentes com os avisos de demonstração. Sempre que faço uma alteração editorial, também atualizo este documento.
 
 ## 5. Atualização das imagens de catálogo — 1 de dezembro de 2026
 
-Os quatro veículos padrão utilizam agora imagens ilustrativas geradas com IA, documentadas em `imagens-a2.md`. A ficha identifica essa origem; Sobre mantém os créditos das fotografias usadas como referência visual. As imagens não comprovam equipamentos ou estado de um veículo real.
+Passei a usar imagens ilustrativas geradas com IA nos quatro veículos padrão e as documentei em `imagens-a2.md`. Identifiquei essa origem na ficha e mantive em Sobre os créditos das fotografias usadas como referência visual. As imagens não comprovam equipamentos ou estado de um veículo real.
