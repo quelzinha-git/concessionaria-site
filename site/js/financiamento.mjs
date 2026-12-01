@@ -3,7 +3,7 @@
  * Taxa mensal fixa de 1,49% a.m. conforme briefing.md e conteudo.md
  */
 
-import { formatarMoeda } from "./formatters.mjs?v=a2-1";
+import { formatarMoeda } from "./formatters.mjs?v=a2-2";
 
 export const TAXA_MENSAL_FIXA = 0.0149; // 1,49% ao mês
 export const ENTRADA_MINIMA = 100;

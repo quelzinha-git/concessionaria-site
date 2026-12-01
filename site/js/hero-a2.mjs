@@ -1,4 +1,4 @@
-import { HERO_MEDIA } from './hero-config.mjs?v=a2-1';
+import { HERO_MEDIA } from './hero-config.mjs?v=a2-2';
 
 const section = document.querySelector('.hero-scroll');
 const stage = document.querySelector('.hero-stage');

@@ -18,7 +18,7 @@ O armazenamento é específico da origem do navegador: outra porta, outro navega
 
 - `briefing-a2.md`: briefing revisado, escopo e critérios.
 - `conteudo-a2.md`: conteúdo refinado das oito páginas.
-- `imagens-a2.md`: dez prompts efetivamente usados, caminhos e finalidades.
+- `imagens-a2.md`: quatorze prompts efetivamente usados, caminhos e finalidades.
 - `video-a2.md`: frames, prompt preparado, bloqueio de geração e instruções de integração.
 - `system-a2.md`: análise e decisões das seis referências de Design System.
 - `design-system-a2.md`: arquivo com o nome solicitado no guia, remetendo ao detalhamento.
@@ -41,3 +41,5 @@ O armazenamento é específico da origem do navegador: outra porta, outro navega
 O vídeo de aproximadamente oito segundos ainda não foi gerado. A transição dos dois frames é uma prévia e não satisfaz sozinha o requisito de sequência de vídeo controlada pela rolagem. O cadastro com foto, a prévia, a persistência, a edição, a remoção da imagem e a exclusão do registro temporário foram conferidos no navegador.
 
 Não foram criados repositório público, deploy ou envio ao Classroom. Conforme solicitado, o trabalho foi feito na pasta atual; a cópia `Projeto_A2` ficará para o envio. O código e as publicações remotas da A1 não foram alterados.
+
+Atualização de 1 de dezembro de 2026: as quatro imagens dos veículos padrão foram substituídas por versões de IA em `site/assets/images/*-a2.webp`, com compatibilidade para registros já salvos. Os prompts estão em `imagens-a2.md`.

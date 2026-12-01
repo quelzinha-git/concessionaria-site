@@ -4,10 +4,10 @@
  */
 
 export const FOTOS_PADRAO = {
-  Sedan: "assets/images/corolla.jpg",
-  SUV: "assets/images/renegade.jpg",
-  Hatch: "assets/images/argo.jpg",
-  Picape: "assets/images/strada.jpg"
+  Sedan: "assets/images/corolla-a2.webp",
+  SUV: "assets/images/renegade-a2.webp",
+  Hatch: "assets/images/argo-a2.webp",
+  Picape: "assets/images/strada-a2.webp"
 };
 
 export const VEICULOS_INICIAIS = [

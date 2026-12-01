@@ -39,7 +39,7 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="css/a2.css?v=a2-1">
+  <link rel="stylesheet" href="css/a2.css?v=a2-2">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
@@ -120,7 +120,7 @@
           <div style="width: 100%; border-radius: var(--radius-productimages); overflow: hidden; background-color: var(--color-canvas);">
             <img id="veiculo-imagem" alt="" style="width: 100%; max-height: 540px; object-fit: contain;">
           </div>
-          <p id="veiculo-foto-nota" class="photo-note text-caption color-mid-gray" hidden><a href="sobre.html#creditos-fotos" class="hairline-link">Foto ilustrativa e créditos</a></p><div class="detail-editorial"><img src="assets/a2/imagem-veiculo.webp" alt="Detalhe de acabamento de um interior automotivo genérico, gerado com IA" width="1672" height="941" loading="lazy"><div><span class="section-eyebrow">Uma escolha começa nos detalhes</span><p>Compare as informações da ficha e veja o que faz sentido para a sua rotina. Veículo, imagem de catálogo e valores são demonstrativos.</p><p class="photo-note color-mid-gray">A cena de interior gerada com IA é ilustrativa e não representa os equipamentos deste veículo.</p></div></div>
+          <p id="veiculo-foto-nota" class="photo-note text-caption color-mid-gray" hidden><a href="sobre.html#creditos-fotos" class="hairline-link">Imagem ilustrativa gerada com IA · créditos</a></p><div class="detail-editorial"><img src="assets/a2/imagem-veiculo.webp" alt="Detalhe de acabamento de um interior automotivo genérico, gerado com IA" width="1672" height="941" loading="lazy"><div><span class="section-eyebrow">Uma escolha começa nos detalhes</span><p>Compare as informações da ficha e veja o que faz sentido para a sua rotina. Veículo, imagem de catálogo e valores são demonstrativos.</p><p class="photo-note color-mid-gray">A cena de interior gerada com IA é ilustrativa e não representa os equipamentos deste veículo.</p></div></div>
         </div>
       </section>
 
@@ -247,11 +247,11 @@
     </div>
   </footer>
 
-  <script type="module" src="js/nav.mjs?v=a2-1"></script>
+  <script type="module" src="js/nav.mjs?v=a2-2"></script>
   <script type="module">
-    import { obterVeiculoPorId } from "./js/db.mjs?v=a2-1";
-    import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-1";
-    import { FOTOS_PADRAO } from "./assets/dados.mjs?v=a2-1";
+    import { obterVeiculoPorId } from "./js/db.mjs?v=a2-2";
+    import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-2";
+    import { FOTOS_PADRAO } from "./assets/dados.mjs?v=a2-2";
 
     async function carregarFicha() {
       const params = new URLSearchParams(window.location.search);
@@ -287,7 +287,7 @@
         const foto = veiculo.imagemUrl || FOTOS_PADRAO[veiculo.categoria] || FOTOS_PADRAO.Sedan;
         const fotoIlustrativa = Object.values(FOTOS_PADRAO).includes(foto);
         imgEl.src = foto;
-        imgEl.alt = fotoIlustrativa ? `Foto ilustrativa para a ficha de ${veiculo.nome}` : veiculo.nome;
+        imgEl.alt = fotoIlustrativa ? `Imagem ilustrativa de ${veiculo.nome}, gerada com IA` : veiculo.nome;
         document.getElementById("veiculo-foto-nota").hidden = !fotoIlustrativa;
 
         document.getElementById("spec-ano").textContent = veiculo.ano || "—";

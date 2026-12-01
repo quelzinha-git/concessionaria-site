@@ -26,7 +26,7 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="css/a2.css?v=a2-1">
+  <link rel="stylesheet" href="css/a2.css?v=a2-2">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
@@ -181,10 +181,10 @@
     </div>
   </footer>
 
-  <script type="module" src="js/nav.mjs?v=a2-1"></script>
+  <script type="module" src="js/nav.mjs?v=a2-2"></script>
   <script type="module">
-    import { listarVeiculos } from "./js/db.mjs?v=a2-1";
-    import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-1";
+    import { listarVeiculos } from "./js/db.mjs?v=a2-2";
+    import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-2";
 
     let todosVeiculos = [];
 
@@ -252,7 +252,7 @@
       grid.innerHTML = lista.map(v => `
         <div class="card-showcase">
           <div class="card-media">
-            <img src="${v.imagemUrl || 'assets/images/corolla.jpg'}" alt="${v.nome}" loading="lazy">
+            <img src="${v.imagemUrl || 'assets/images/corolla-a2.webp'}" alt="${v.nome}" loading="lazy">
           </div>
           <div class="card-body">
             <span class="card-eyebrow">${v.categoria || 'Seminovo'}</span>

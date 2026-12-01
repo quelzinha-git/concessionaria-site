@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/design-system.css">
-  <link rel="stylesheet" href="css/a2.css?v=a2-1">
+  <link rel="stylesheet" href="css/a2.css?v=a2-2">
 </head>
 <body class="home-page">
   <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
@@ -176,11 +176,11 @@
     </div>
   </footer>
 
-  <script type="module" src="js/nav.mjs?v=a2-1"></script>
-  <script type="module" src="js/hero-a2.mjs?v=a2-1"></script>
+  <script type="module" src="js/nav.mjs?v=a2-2"></script>
+  <script type="module" src="js/hero-a2.mjs?v=a2-2"></script>
   <script type="module">
-    import { listarVeiculos } from "./js/db.mjs?v=a2-1";
-    import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-1";
+    import { listarVeiculos } from "./js/db.mjs?v=a2-2";
+    import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-2";
 
     async function carregarRecentes() {
       try {
@@ -200,7 +200,7 @@
         grid.innerHTML = recentes.map(v => `
           <div class="card-showcase">
             <div class="card-media">
-              <img src="${v.imagemUrl || 'assets/images/corolla.jpg'}" alt="${v.nome}">
+              <img src="${v.imagemUrl || 'assets/images/corolla-a2.webp'}" alt="${v.nome}">
             </div>
             <div class="card-body">
               <span class="card-eyebrow">${v.categoria || 'Seminovo'}</span>

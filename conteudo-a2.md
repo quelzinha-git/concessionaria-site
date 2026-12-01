@@ -180,3 +180,7 @@ Usar rótulos de erro específicos para orientar a correção do campo. Estados 
 ## 4. Revisão de aplicação
 
 Antes de encerrar a auditoria: conferir se os textos acima correspondem ao comportamento final, se todos os botões levam à ação descrita e se mensagens dinâmicas não contradizem os avisos de demonstração. Qualquer alteração editorial durante a implementação deve ser refletida neste documento.
+
+## 5. Atualização das imagens de catálogo — 1 de dezembro de 2026
+
+Os quatro veículos padrão utilizam agora imagens ilustrativas geradas com IA, documentadas em `imagens-a2.md`. A ficha identifica essa origem; Sobre mantém os créditos das fotografias usadas como referência visual. As imagens não comprovam equipamentos ou estado de um veículo real.

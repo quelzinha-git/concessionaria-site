@@ -2,7 +2,7 @@
 
 ## Produção e critérios
 
-Imagens produzidas com a ferramenta integrada ImageGen. Foram geradas oito imagens novas e distintas para as oito páginas e dois frames adicionais para a futura geração do vídeo. Os frames não substituem as imagens das páginas. Os originais PNG foram preservados no local de geração; os arquivos usados pelo site estão neste projeto.
+Imagens produzidas com a ferramenta integrada ImageGen. Foram geradas oito imagens novas e distintas para as oito páginas, quatro imagens dos veículos padrão e dois frames adicionais para a futura geração do vídeo. Os frames não substituem as imagens das páginas. Os originais PNG foram preservados no local de geração; os arquivos usados pelo site estão neste projeto.
 
 Os prompts abaixo são os prompts efetivamente utilizados. Consideram sujeito, ação, estilo, cenário, cores e iluminação, enquadramento e atmosfera. As saídas foram revisadas visualmente quanto à composição, coerência e legibilidade de uso; imagens editoriais não representam uma loja real ou equipamentos de um veículo cadastrado.
 
@@ -133,7 +133,7 @@ Use case: photorealistic-natural. Asset type: landscape 16:9 editorial website p
 
 ## Imagens herdadas da A1
 
-As quatro fotografias dos veículos do catálogo foram preservadas. Elas não são contabilizadas como as novas imagens obrigatórias da A2. Os créditos e as licenças dessas fotografias permanecem em `site/sobre.html#creditos-fotos`. Fotos cadastradas pela gestão pertencem aos registros locais.
+As quatro fotografias herdadas foram substituídas no catálogo por novas imagens geradas com IA em 1 de dezembro de 2026. Os arquivos originais permanecem como referências visuais, com créditos e licenças em `site/sobre.html#creditos-fotos`. Fotos enviadas pelo usuário na gestão são preservadas. As quatro imagens de veículos são adicionais às oito imagens obrigatórias das páginas e aos dois frames.
 
 ## Conferência
 
@@ -143,3 +143,53 @@ As quatro fotografias dos veículos do catálogo foram preservadas. Elas não s�
 - [x] Arquivos finais presentes no projeto, sem dependência do diretório externo de geração.
 - [x] Cenas editoriais identificadas como ilustrativas.
 - [ ] Vídeo gerado a partir dos dois frames e validado na Hero.
+
+## Imagens dos veículos padrão — atualização de 1 de dezembro de 2026
+
+As quatro imagens foram produzidas com ImageGen integrado usando as fotografias herdadas como referência de aparência do veículo. Possuem 1586 × 992 pixels, foram convertidas para WebP e revisadas visualmente. Enquadramento, cenário e luz foram uniformizados. São ilustrações do catálogo acadêmico.
+
+### Toyota Corolla GLi
+
+- **Arquivo:** `site/assets/images/corolla-a2.webp`
+- **Referência visual:** `site/assets/images/corolla.jpg` (créditos em Sobre).
+- **Finalidade:** substituir a imagem padrão nos cards da Home, estoque, ficha e gestão; também ser a alternativa da categoria correspondente.
+- **Ferramenta:** ImageGen integrado, com referência fotográfica.
+
+```text
+Use case: product-mockup. Asset type: standalone automotive catalog photograph for the Rota Motores academic website. Input image is a vehicle appearance reference only, not the background or composition to preserve. Create a NEW photorealistic professional catalog shot. Scene: a clean contemporary covered showroom pavilion, warm ivory plaster wall, charcoal structural accents, pale concrete floor, a narrow opening with softly blurred Brazilian semiarid vegetation. No other vehicles. Subject completely stationary. Style: refined natural editorial automotive photography, believable everyday preowned car, realistic wheels, body panels, reflections and glass. Lighting: broad soft morning daylight from the left, gentle grounded shadows, warm neutral palette. Framing: landscape 16:10, front-left three-quarter view at headlight height with a 50mm-equivalent lens, full car entirely visible with generous breathing space on every side, centered horizontally, car occupies about 70 percent of image width. No people, showroom branding, pricing, headlines, watermarks or collage. License plate plain neutral without letters or numbers. Do not turn the image into a poster or a website mockup. Vehicle: a silver metallic Toyota Corolla GLi sedan, model year 2023, consistent with the supplied Corolla reference's recognizable proportions, narrow swept headlights and large lower grille. Preserve its everyday sedan identity and silver paint; avoid sport trim, oversized wheels or aftermarket modifications.
+```
+
+### Jeep Renegade Sport
+
+- **Arquivo:** `site/assets/images/renegade-a2.webp`
+- **Referência visual:** `site/assets/images/renegade.jpg` (créditos em Sobre).
+- **Finalidade:** substituir a imagem padrão nos cards da Home, estoque, ficha e gestão; também ser a alternativa da categoria correspondente.
+- **Ferramenta:** ImageGen integrado, com referência fotográfica.
+
+```text
+Use case: product-mockup. Asset type: standalone automotive catalog photograph for the Rota Motores academic website. Input image is a vehicle appearance reference only, not the background or composition to preserve. Create a NEW photorealistic professional catalog shot. Scene: a clean contemporary covered showroom pavilion, warm ivory plaster wall, charcoal structural accents, pale concrete floor, a narrow opening with softly blurred Brazilian semiarid vegetation. No other vehicles. Subject completely stationary. Style: refined natural editorial automotive photography, believable everyday preowned car, realistic wheels, body panels, reflections and glass. Lighting: broad soft morning daylight from the left, gentle grounded shadows, warm neutral palette. Framing: landscape 16:10, front-left three-quarter view at headlight height with a 50mm-equivalent lens, full car entirely visible with generous breathing space on every side, centered horizontally, car occupies about 70 percent of image width. No people, showroom branding, pricing, headlines, watermarks or collage. License plate plain neutral without letters or numbers. Do not turn the image into a poster or a website mockup. Vehicle: a dark graphite gray Jeep Renegade Sport compact SUV, 2021/2022 catalog reference. Preserve the supplied reference's recognizable upright boxy proportions, round headlights and seven-slot grille. Change the pale bluish-gray paint in the reference to the advertised dark graphite gray. Normal road tires and restrained stock wheels, no off-road accessories.
+```
+
+### Fiat Argo Drive
+
+- **Arquivo:** `site/assets/images/argo-a2.webp`
+- **Referência visual:** `site/assets/images/argo.jpg` (créditos em Sobre).
+- **Finalidade:** substituir a imagem padrão nos cards da Home, estoque, ficha e gestão; também ser a alternativa da categoria correspondente.
+- **Ferramenta:** ImageGen integrado, com referência fotográfica.
+
+```text
+Use case: product-mockup. Asset type: standalone automotive catalog photograph for the Rota Motores academic website. Input image is a vehicle appearance reference only, not the background or composition to preserve. Create a NEW photorealistic professional catalog shot. Scene: a clean contemporary covered showroom pavilion, warm ivory plaster wall, charcoal structural accents, pale concrete floor, a narrow opening with softly blurred Brazilian semiarid vegetation. No other vehicles. Subject completely stationary. Style: refined natural editorial automotive photography, believable everyday preowned car, realistic wheels, body panels, reflections and glass. Lighting: broad soft morning daylight from the left, gentle grounded shadows, warm neutral palette. Framing: landscape 16:10, front-left three-quarter view at headlight height with a 50mm-equivalent lens, full car entirely visible with generous breathing space on every side, centered horizontally, car occupies about 70 percent of image width. No people, showroom branding, pricing, headlines, watermarks or collage. License plate plain neutral without letters or numbers. Do not turn the image into a poster or a website mockup. Vehicle: a solid white Fiat Argo Drive five-door compact hatchback, model year 2023, matching the reference's recognizable proportions, front lights and dark grille. Preserve white paint, restrained base trim and everyday stock wheels; do not add a sport body kit, roof rack or oversized alloy wheels.
+```
+
+### Fiat Strada Endurance
+
+- **Arquivo:** `site/assets/images/strada-a2.webp`
+- **Referência visual:** `site/assets/images/strada.jpg` (créditos em Sobre).
+- **Finalidade:** substituir a imagem padrão nos cards da Home, estoque, ficha e gestão; também ser a alternativa da categoria correspondente.
+- **Ferramenta:** ImageGen integrado, com referência fotográfica.
+
+```text
+Use case: product-mockup. Asset type: standalone automotive catalog photograph for the Rota Motores academic website. Input image is a vehicle appearance reference only, not the background or composition to preserve. Create a NEW photorealistic professional catalog shot. Scene: a clean contemporary covered showroom pavilion, warm ivory plaster wall, charcoal structural accents, pale concrete floor, a narrow opening with softly blurred Brazilian semiarid vegetation. No other vehicles. Subject completely stationary. Style: refined natural editorial automotive photography, believable everyday preowned car, realistic wheels, body panels, reflections and glass. Lighting: broad soft morning daylight from the left, gentle grounded shadows, warm neutral palette. Framing: landscape 16:10, front-left three-quarter view at headlight height with a 50mm-equivalent lens, full car entirely visible with generous breathing space on every side, centered horizontally, car occupies about 70 percent of image width. No people, showroom branding, pricing, headlines, watermarks or collage. License plate plain neutral without letters or numbers. Do not turn the image into a poster or a website mockup. Vehicle: a vivid Montecarlo red Fiat Strada Endurance compact pickup, 2022 catalog reference. Preserve the recognizable second-generation Strada shape, red body, black protective lower trim and visible pickup cargo bed. Keep ordinary Endurance-style work-truck character and stock wheels. No cargo, signage, aftermarket lift or off-road accessories.
+```
+
+A leitura dos registros armazenados no IndexedDB reconhece os caminhos padrão antigos em JPG e SVG e passa a exibir os novos WebP. Não é necessário restaurar o estoque. Fotos próprias e demais dados não são alterados.

@@ -123,3 +123,19 @@ O site local está pronto para o refinamento do usuário, com os fluxos testados
 - Preencher integrantes e links em `entrega-a2.md` e anexá-lo ao Classroom.
 
 Publicação e envio não foram executados por instrução expressa do usuário, não por falha do site local.
+
+## Atualização de 1 de dezembro de 2026 — imagens do catálogo
+
+A pedido do usuário, foram geradas quatro novas imagens com ImageGen integrado para Toyota Corolla GLi prata, Jeep Renegade Sport grafite, Fiat Argo Drive branco e Fiat Strada Endurance vermelha. Os originais da A1 foram utilizados como referências visuais. As saídas foram revisadas e salvas em `site/assets/images/{corolla,renegade,argo,strada}-a2.webp`, com 1586 × 992 pixels.
+
+As referências padrão foram substituídas nos dados iniciais e nas alternativas da Home e do estoque. Ficha e gestão utilizam a mesma origem de dados. A leitura de registros antigos reconhece os oito caminhos anteriores em JPG/SVG e apresenta os novos WebP sem restaurar o catálogo ou regravar registros. Fotos enviadas pelo usuário e caminhos próprios permanecem intactos. Os recursos locais receberam nova identificação de versão para evitar uso dos módulos anteriores em cache.
+
+Verificações executadas nesta atualização:
+
+- Inspeção visual das quatro imagens geradas, incluindo cores, composição e enquadramento.
+- Teste de leitura da camada de dados com IndexedDB simulado: oito caminhos antigos convertidos tanto na listagem quanto na consulta individual; duas fotos próprias preservadas; registros persistidos sem alteração.
+- Conferência dos quatro arquivos novos e da associação distinta dos quatro veículos iniciais.
+- Verificação estática das oito páginas e sintaxe de 16 arquivos/trechos JavaScript, sem problemas.
+- `git diff --check` sem erros.
+
+Os testes de navegador registrados nos ciclos anteriores pertencem à versão anterior das imagens. Nesta atualização foram repetidas a inspeção dos assets e as verificações estática e de compatibilidade de dados. Os prompts efetivamente enviados e os créditos das referências estão atualizados em `imagens-a2.md` e na página Sobre.
