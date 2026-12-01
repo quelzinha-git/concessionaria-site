@@ -1,0 +1,134 @@
+{
+  "sha256": {
+    "assets/video.mp4": "79701960c0bba5ee9a5b5d540a704370f6dfb413705fbc34ea7f56c9527cf247",
+    "site/assets/hero-video.mp4": "79701960c0bba5ee9a5b5d540a704370f6dfb413705fbc34ea7f56c9527cf247",
+    "site/assets/hero-video-scroll.mp4": "05e38766ec402ea4bc60cc8a32699f4ca61d91b02dccf97a85357d9370696a46"
+  },
+  "media": {
+    "site/assets/hero-video.mp4": {
+      "file": "concessionaria-site\\site\\assets\\hero-video.mp4",
+      "bytes": 6938811,
+      "timescale": 1000,
+      "durationSeconds": 7.93,
+      "tracks": [
+        {
+          "kind": "vide",
+          "timescale": 12288,
+          "durationSeconds": 7.916666666666667,
+          "width": 1920,
+          "height": 1080,
+          "codec": "avc1",
+          "samples": 190,
+          "fps": 24.0,
+          "keyframes": 1
+        },
+        {
+          "kind": "soun",
+          "timescale": 48000,
+          "durationSeconds": 7.972666666666667,
+          "codec": "mp4a",
+          "samples": 374
+        }
+      ]
+    },
+    "site/assets/hero-video-scroll.mp4": {
+      "file": "concessionaria-site\\site\\assets\\hero-video-scroll.mp4",
+      "bytes": 12321683,
+      "timescale": 1000,
+      "durationSeconds": 7.917,
+      "tracks": [
+        {
+          "kind": "vide",
+          "timescale": 12288,
+          "durationSeconds": 7.916666666666667,
+          "width": 1920,
+          "height": 1080,
+          "codec": "avc1",
+          "samples": 190,
+          "fps": 24.0,
+          "keyframes": 32
+        }
+      ]
+    }
+  },
+  "tests": {
+    "desktop": [
+      {
+        "step": "descida-1",
+        "duration": 7.916667,
+        "muted": true,
+        "paused": true,
+        "progress": "0.308",
+        "readyState": 4,
+        "time": 2.423589
+      },
+      {
+        "step": "descida-2",
+        "duration": 7.916667,
+        "muted": true,
+        "paused": true,
+        "progress": "0.615",
+        "readyState": 4,
+        "time": 4.847179
+      },
+      {
+        "step": "retorno",
+        "duration": 7.916667,
+        "muted": true,
+        "paused": true,
+        "progress": "0.346",
+        "readyState": 4,
+        "time": 2.726538
+      },
+      {
+        "step": "final",
+        "duration": 7.916667,
+        "muted": true,
+        "paused": true,
+        "progress": "0.962",
+        "readyState": 4,
+        "time": 7.573718
+      }
+    ],
+    "mobile": [
+      {
+        "step": "inicio",
+        "progress": "0.000",
+        "time": 0
+      },
+      {
+        "step": "descida",
+        "client": 375,
+        "duration": 7.916667,
+        "loaded": true,
+        "muted": true,
+        "paused": true,
+        "progress": "0.307",
+        "scroll": 375,
+        "time": 2.418442
+      },
+      {
+        "step": "avanco",
+        "client": 375,
+        "duration": 7.916667,
+        "loaded": true,
+        "muted": true,
+        "paused": true,
+        "progress": "0.614",
+        "scroll": 375,
+        "time": 4.836885
+      },
+      {
+        "step": "retorno",
+        "client": 375,
+        "duration": 7.916667,
+        "loaded": true,
+        "muted": true,
+        "paused": true,
+        "progress": "0.307",
+        "scroll": 375,
+        "time": 2.418442
+      }
+    ]
+  }
+}

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/design-system.css">
-  <link rel="stylesheet" href="css/a2.css?v=a2-2">
+  <link rel="stylesheet" href="css/a2.css?v=hero-frames-2">
 </head>
 <body class="home-page">
   <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
@@ -52,12 +52,11 @@
   </nav>
 
   <main id="main-content">
-    <section class="hero-scroll" aria-labelledby="hero-title">
+    <section class="hero-scroll" aria-labelledby="hero-title" data-frame-count="95" data-frame-base="assets/hero-frames/">
       <div class="hero-stage">
         <div class="hero-visual" aria-hidden="true">
           <img src="assets/frame-inicial.jpg" width="1672" height="941" fetchpriority="high" alt="">
-          <img class="hero-final" src="assets/frame-final.jpg" width="1672" height="941" alt="">
-          <video id="hero-video" muted playsinline preload="metadata" disablepictureinpicture></video>
+          <canvas id="hero-sequence" width="1280" height="720"></canvas>
         </div>
         <div class="hero-shade"></div>
         <div class="container">
@@ -70,6 +69,8 @@
           </div>
           <div class="hero-bottom">
             <a href="#possibilidades" class="hero-scroll-hint"><span aria-hidden="true">↓</span> Role para explorar</a>
+            <button type="button" class="hero-motion-toggle" id="hero-motion-toggle" aria-pressed="true">Pausar animação</button>
+            <span id="hero-motion-status" class="hero-motion-status" role="status" hidden></span>
             <p class="hero-credit">Cena ilustrativa criada com IA<br>Projeto acadêmico</p>
           </div>
         </div>
@@ -177,7 +178,7 @@
   </footer>
 
   <script type="module" src="js/nav.mjs?v=a2-2"></script>
-  <script type="module" src="js/hero-a2.mjs?v=a2-2"></script>
+  <script defer src="js/hero-sequence.js?v=hero-frames-2"></script>
   <script type="module">
     import { listarVeiculos } from "./js/db.mjs?v=a2-2";
     import { formatarMoeda, formatarKm } from "./js/formatters.mjs?v=a2-2";

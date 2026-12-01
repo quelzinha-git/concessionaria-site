@@ -8,4 +8,4 @@
 - **GitHub público da A2:** pendente; não criado nesta execução, por solicitação do usuário.
 - **Novo site da A2 no Render:** pendente; não publicado nesta execução, por solicitação do usuário.
 
-Antes do envio: concluir e testar o vídeo/parallax, revisar a auditoria, preencher os integrantes e os links reais. Anexar este arquivo ao Classroom somente após a versão final estar pronta. A pasta Projeto_A2 será preparada pelo usuário para o envio.
+Antes do envio: revisar a versão final do vídeo/parallax e a auditoria, preencher os integrantes e os links reais. Anexar este arquivo ao Classroom somente após a versão final estar pronta. A pasta Projeto_A2 será preparada pelo usuário para o envio.

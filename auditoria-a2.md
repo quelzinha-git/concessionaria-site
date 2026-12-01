@@ -4,7 +4,7 @@
 
 Versão local preparada em 30 de novembro de 2026, a partir de `concessionaria-site`, conforme confirmação do usuário. As oito páginas foram preservadas. Não houve publicação, criação de repositório remoto ou envio ao Classroom. A pasta `Projeto_A2` será organizada pelo usuário para o envio.
 
-**Resultado:** interface e fluxos locais verificados, com oito imagens novas aplicadas e dois frames adicionais. **Vídeo e teste do parallax com o MP4 real continuam pendentes.** A prévia de transição entre frames não foi considerada aprovação desse requisito.
+**Resultado atual (1 de dezembro de 2026):** interface e fluxos locais verificados; vídeo fornecido pelo usuário integrado e testado com avanço e retorno pela rolagem no computador e em simulação de celular. Os ciclos abaixo preservam o histórico das etapas anteriores. A integração do MP4 e suas evidências estão no ciclo adicional ao final.
 
 ## Ambientes e evidências
 
@@ -82,7 +82,7 @@ Os rótulos de salvar agora distinguem cadastro de edição. A autenticação co
 
 Esta verificação cobre o navegador e os tamanhos registrados. Não equivale a auditoria completa de acessibilidade, teste em todos os navegadores ou uso em aparelho físico.
 
-## Hero e parallax — distinção entre prévia e requisito final
+## Hero e parallax — registro anterior à chegada do MP4
 
 Foi testado o controle da prévia por rolagem: o progresso passou de `0.000` para aproximadamente `0.769` na descida e retornou para aproximadamente `0.385` na subida. A opacidade do frame final acompanhou esses valores. O texto e as ações permaneceram legíveis no computador e no celular.
 
@@ -112,7 +112,7 @@ As orientações abaixo descrevem os pedidos de ajuste usados durante a implemen
 5. “Distinguir o texto do botão e a mensagem de sucesso entre cadastro e edição.”
 6. “Manter o estado do vídeo como pendente; preparar o controle por rolagem sem apresentar uma transição de imagens como vídeo gerado.”
 
-## Conclusão e pendências
+## Conclusão da primeira versão, antes da chegada do MP4
 
 O site local está pronto para o refinamento do usuário, com os fluxos testados acima e documentação das mídias. A avaliação completa ainda depende de:
 
@@ -139,3 +139,38 @@ Verificações executadas nesta atualização:
 - `git diff --check` sem erros.
 
 Os testes de navegador registrados nos ciclos anteriores pertencem à versão anterior das imagens. Nesta atualização foram repetidas a inspeção dos assets e as verificações estática e de compatibilidade de dados. Os prompts efetivamente enviados e os créditos das referências estão atualizados em `imagens-a2.md` e na página Sobre.
+
+## Ciclo adicional de 1 de dezembro de 2026 — vídeo real na Hero
+
+**Resultado: integração concluída e rolagem do vídeo confirmada nos dois sentidos.** Este ciclo substitui a pendência de geração/integração do MP4 descrita no histórico anterior.
+
+1. Arquivo recebido em `assets/video.mp4`, com vídeo H.264 de 1920 × 1080, 24 fps e aproximadamente oito segundos. A cópia `site/assets/hero-video.mp4` tem o mesmo SHA-256 do recebido.
+2. Criada `site/assets/hero-video-scroll.mp4`, mantendo resolução e quadros, sem áudio, com quadros-chave a cada seis quadros e metadados no início. O original tem um quadro-chave; a versão usada tem 32. O tamanho maior da cópia prioriza busca temporal suave nos dois sentidos.
+3. Inspeção de quadros extraídos do início, meio e fim; decodificação completa da cópia sem erros reportados.
+4. Configuração ativada e carregamento conferido por HTTP local. No navegador: duração de 7,916667s, 1920 × 1080, pronto para exibição, pausado e mudo.
+5. Desktop, 1280 × 720: rolagem avançou de 2,424s para 4,847s e retornou para 2,727s. O limite final permaneceu em 7,877s. A rolagem controla o instante exibido; não há autoplay substituindo o efeito.
+6. Celular simulado, 390 × 844: início em 0s; avanço para 2,418s e 4,837s; retorno para 2,418s. Largura de conteúdo e rolagem ambas de 375px, sem transbordamento horizontal.
+7. Textos e CTAs legíveis nas capturas, com o vídeo carregado. Não foram retornados erros ou avisos no console consultado.
+
+Evidências: `evidencias/a2/hero-video-testes.json`, `hero-video-integracao.json`, `hero-video-desktop.jpg`, `hero-video-desktop-rolagem.jpg`, `hero-video-mobile.jpg`, e quadros `video-inicio.jpg`, `video-meio.jpg`, `video-fim.jpg`. A documentação de origem, arquivos e prompt de referência está em `video-a2.md`.
+
+Permanecem para a finalização pelo usuário: refinamentos desejados, conferência em aparelho físico e na hospedagem final, preparação de `Projeto_A2`, novo GitHub/Render e envio ao Classroom. Nenhuma publicação foi realizada nesta integração.
+
+## Correção da Hero após relato de imagem estática
+
+O usuário confirmou que usava a porta 8001 e via a cena da estrada sem movimento. A implementação anterior controlava `currentTime` do MP4 e apresentou resultados no navegador integrado, mas o usuário não observou a animação no seu navegador. Não foi atribuído o relato à pasta errada ou a uma configuração de sistema sem comprovação.
+
+A correção utiliza **95 quadros WebP de 1280 × 720 extraídos do MP4 original**, conforme a alternativa permitida no guia. A rolagem determina o quadro desenhado em canvas pelo script clássico `hero-sequence.js`. O original permanece em `site/assets/hero-video.mp4`. Foram substituídos o controle de busca temporal do vídeo e a alternativa de dissolução entre dois frames; CSS e JavaScript usam novos identificadores de versão.
+
+O botão “Ativar animação” / “Pausar animação” torna explícito o estado. A preferência de movimento reduzido começa com a animação pausada e permite ativação voluntária. Carregamento e falha de mídia deixam de ser silenciosos.
+
+Verificações da correção:
+
+- Desktop e celular simulado: quadros desenhados **0 → 29 → 58 → 29** na descida e no retorno.
+- Limite final: quadro 94 carregado e desenhado.
+- Botão: estado ativo → pausado → ativo confirmado.
+- Celular: largura disponível e de rolagem de 375px, sem transbordamento.
+- Noventa e cinco WebP verificados; sintaxe do novo script e verificação estática sem problemas.
+- Nenhum erro ou aviso retornado no console consultado.
+
+Evidências atuais em `hero-sequencia-testes.json` e nas capturas `hero-sequencia-*.jpg`, dentro de `evidencias/a2/`. As evidências do controle direto do MP4 são históricas. A revisão continua local e nenhuma configuração do sistema do usuário foi alterada.

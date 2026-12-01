@@ -1,0 +1,80 @@
+{
+  "desktop": [
+    {
+      "step": "descida-1",
+      "duration": 7.916667,
+      "muted": true,
+      "paused": true,
+      "progress": "0.308",
+      "readyState": 4,
+      "time": 2.423589
+    },
+    {
+      "step": "descida-2",
+      "duration": 7.916667,
+      "muted": true,
+      "paused": true,
+      "progress": "0.615",
+      "readyState": 4,
+      "time": 4.847179
+    },
+    {
+      "step": "retorno",
+      "duration": 7.916667,
+      "muted": true,
+      "paused": true,
+      "progress": "0.346",
+      "readyState": 4,
+      "time": 2.726538
+    },
+    {
+      "step": "final",
+      "duration": 7.916667,
+      "muted": true,
+      "paused": true,
+      "progress": "0.962",
+      "readyState": 4,
+      "time": 7.573718
+    }
+  ],
+  "mobile": [
+    {
+      "step": "inicio",
+      "progress": "0.000",
+      "time": 0
+    },
+    {
+      "step": "descida",
+      "client": 375,
+      "duration": 7.916667,
+      "loaded": true,
+      "muted": true,
+      "paused": true,
+      "progress": "0.307",
+      "scroll": 375,
+      "time": 2.418442
+    },
+    {
+      "step": "avanco",
+      "client": 375,
+      "duration": 7.916667,
+      "loaded": true,
+      "muted": true,
+      "paused": true,
+      "progress": "0.614",
+      "scroll": 375,
+      "time": 4.836885
+    },
+    {
+      "step": "retorno",
+      "client": 375,
+      "duration": 7.916667,
+      "loaded": true,
+      "muted": true,
+      "paused": true,
+      "progress": "0.307",
+      "scroll": 375,
+      "time": 2.418442
+    }
+  ]
+}

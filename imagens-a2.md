@@ -2,7 +2,7 @@
 
 ## Produção e critérios
 
-Imagens produzidas com a ferramenta integrada ImageGen. Foram geradas oito imagens novas e distintas para as oito páginas, quatro imagens dos veículos padrão e dois frames adicionais para a futura geração do vídeo. Os frames não substituem as imagens das páginas. Os originais PNG foram preservados no local de geração; os arquivos usados pelo site estão neste projeto.
+Imagens produzidas com a ferramenta integrada ImageGen. Foram geradas oito imagens novas e distintas para as oito páginas, quatro imagens dos veículos padrão e dois frames adicionais de referência para o vídeo. Os frames não substituem as imagens das páginas. Os originais PNG foram preservados no local de geração; os arquivos usados pelo site estão neste projeto.
 
 Os prompts abaixo são os prompts efetivamente utilizados. Consideram sujeito, ação, estilo, cenário, cores e iluminação, enquadramento e atmosfera. As saídas foram revisadas visualmente quanto à composição, coerência e legibilidade de uso; imagens editoriais não representam uma loja real ou equipamentos de um veículo cadastrado.
 
@@ -26,7 +26,7 @@ Oito arquivos WebP, todos com 1672 × 941 pixels. A imagem própria da Home tamb
 - `site/assets/frame-inicial.jpg`: composição inicial do sedã prata no sertão ao amanhecer.
 - `site/assets/frame-final.jpg`: aproximação do mesmo protagonista e cenário, gerada usando o frame inicial como referência.
 - Ambos com 1672 × 941 pixels. A conversão de PNG para JPEG não alterou a composição.
-- Atualmente usados como prévia visual controlada pela rolagem. O vídeo ainda não foi gerado: consultar `video-a2.md`.
+- Referências fornecidas para a geração do vídeo; também permanecem como alternativa visual. O MP4 do usuário foi integrado em 1 de dezembro de 2026: consultar `video-a2.md`.
 
 ## Prompts efetivamente usados
 
@@ -142,7 +142,7 @@ As quatro fotografias herdadas foram substituídas no catálogo por novas imagen
 - [x] Dois frames produzidos e documentados separadamente.
 - [x] Arquivos finais presentes no projeto, sem dependência do diretório externo de geração.
 - [x] Cenas editoriais identificadas como ilustrativas.
-- [ ] Vídeo gerado a partir dos dois frames e validado na Hero.
+- [x] Vídeo fornecido pelo usuário após os frames e o prompt; integrado e validado com rolagem nos dois sentidos. Detalhes de origem e confirmação em `video-a2.md`.
 
 ## Imagens dos veículos padrão — atualização de 1 de dezembro de 2026
 

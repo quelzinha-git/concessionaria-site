@@ -1,0 +1,55 @@
+{
+  "desktop": [
+    {
+      "step": "inicio",
+      "drawn": "0",
+      "progress": "0.000"
+    },
+    {
+      "step": "descida-1",
+      "drawn": "29",
+      "progress": "0.308"
+    },
+    {
+      "step": "descida-2",
+      "drawn": "58",
+      "progress": "0.615"
+    },
+    {
+      "step": "retorno",
+      "drawn": "29",
+      "progress": "0.308"
+    }
+  ],
+  "mobile": [
+    {
+      "step": "inicio",
+      "drawn": "0",
+      "progress": "0.000",
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "step": "descida",
+      "drawn": "29",
+      "progress": "0.307",
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "step": "avanco",
+      "drawn": "58",
+      "progress": "0.614",
+      "scroll": 375,
+      "width": 375
+    },
+    {
+      "step": "retorno",
+      "drawn": "29",
+      "progress": "0.307",
+      "scroll": 375,
+      "width": 375
+    }
+  ],
+  "endFrame": 94
+}

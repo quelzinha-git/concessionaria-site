@@ -1,0 +1,9 @@
+{
+  "source": "assets/hero-video.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 12,
+  "count": 95,
+  "pattern": "assets/hero-frames/frame-{index}.webp",
+  "bytes": 10108556
+}
