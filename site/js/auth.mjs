@@ -34,7 +34,7 @@ export function fazerLogin(usuario, senha) {
 
   return { 
     sucesso: false, 
-    erro: "Credenciais inválidas. Verifique o usuário e a senha." 
+    erro: "Não foi possível entrar. Confira os dados informados e tente novamente."
   };
 }
 

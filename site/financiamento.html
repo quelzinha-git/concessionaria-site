@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Simulador de Financiamento — Rota Motores</title>
-  <meta name="description" content="Simule o financiamento do seu carro seminovo em Sousa, PB. Taxa fixa de 1,49% ao mês com prazos flexíveis de até 60 parcelas.">
+  <title>Simulador de financiamento — Rota Motores</title>
+  <meta name="description" content="Ajuste entrada e prazo e explore uma estimativa acadêmica de parcelas para um veículo da vitrine.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -57,8 +57,10 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="css/a2.css?v=a2-1">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
 
   <!-- Barra de Navegação Global Fixa -->
   <header class="global-nav">
@@ -97,16 +99,14 @@
     <a href="admin.html">Painel de Gestão</a>
   </nav>
 
-  <main>
+  <main id="main-content">
     <!-- Topo da Página (Faixa Branca) -->
-    <section class="section section-compact section-white page-photo">
-      <div class="container">
-        <span class="section-eyebrow">Planejamento Transparente</span>
-        <h1 class="text-heading" style="margin-bottom: 12px;">Simule seu financiamento</h1>
-        <p class="text-body-sm color-mid-gray" style="max-width: 680px;">
-          Escolha um veículo e compare prazos com taxa fictícia fixa de 1,49% ao mês. Sem taxas ocultas, calculando a estimativa da parcela diretamente no seu navegador.
-        </p>
-      </div>
+    <section class="section section-compact section-white page-intro">
+      <div class="container"><div class="intro-copy">
+        <span class="section-eyebrow">Planeje o próximo passo</span>
+        <h1 class="text-heading" style="margin-bottom: 12px;">Veja como a escolha cabe nos seus planos.</h1>
+        <p class="text-body-sm color-mid-gray" style="max-width: 680px;">Escolha um veículo, ajuste a entrada e compare prazos. A simulação ajuda a entender a estimativa antes de seguir adiante.</p>
+      </div><figure class="page-image"><img src="assets/a2/imagem-financiamento.webp" alt="Chaves e caderno sobre uma mesa, em uma cena de planejamento gerada com IA." width="1672" height="941"><figcaption>Cena ilustrativa gerada com IA.</figcaption></figure></div>
     </section>
 
     <!-- Formulário e Resultados (Faixa Canvas) -->
@@ -116,7 +116,7 @@
           
           <!-- Formulário de Simulação -->
           <div class="panel-surface">
-            <h2 class="text-subheading" style="margin-bottom: 24px;">Dados da Simulação</h2>
+            <h2 class="text-subheading" style="margin-bottom: 24px;">Monte sua simulação</h2>
 
             <form id="form-financiamento" novalidate>
               <!-- Seleção do Carro -->
@@ -161,7 +161,7 @@
               </div>
 
               <!-- Mensagem de Erro de Validação -->
-              <div id="msg-erro" class="alert-notice alert-error" style="display: none;"></div>
+              <div id="msg-erro" role="alert" class="alert-notice alert-error" style="display: none;"></div>
 
               <div style="margin-top: 32px;">
                 <button type="submit" class="btn-pill-primary" style="width: 100%;">
@@ -174,8 +174,8 @@
           <!-- Resultado do Cálculo -->
           <div class="panel-surface sticky-panel">
             <div class="result-header">
-              <h2 class="text-subheading" style="font-size: 22px;">Estimativa Calculada</h2>
-              <span class="badge-pill badge-cool">Taxa 1,49% a.m.</span>
+              <h2 class="text-subheading" style="font-size: 22px;">Sua estimativa, com clareza.</h2>
+              <span class="badge-pill badge-cool">Taxa fictícia 1,49% a.m.</span>
             </div>
 
             <!-- Destaque do Valor da Parcela -->
@@ -235,7 +235,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Rota Motores</div>
           <p class="text-caption color-mid-gray">
-            Concessionária fictícia de seminovos ambientada em Sousa, PB. Projeto acadêmico de Desenvolvimento de Aplicações Web.
+            Um próximo caminho começa com uma escolha bem informada. Concessionária fictícia em Sousa, PB.
           </p>
         </div>
 
@@ -274,11 +274,11 @@
     </div>
   </footer>
 
-  <script type="module" src="js/nav.mjs"></script>
+  <script type="module" src="js/nav.mjs?v=a2-1"></script>
   <script type="module">
-    import { listarVeiculos } from "./js/db.mjs";
-    import { formatarMoeda } from "./js/formatters.mjs";
-    import { calcularFinanciamento, ENTRADA_MINIMA } from "./js/financiamento.mjs";
+    import { listarVeiculos } from "./js/db.mjs?v=a2-1";
+    import { formatarMoeda } from "./js/formatters.mjs?v=a2-1";
+    import { calcularFinanciamento, ENTRADA_MINIMA } from "./js/financiamento.mjs?v=a2-1";
 
     let veiculosDisponiveis = [];
 

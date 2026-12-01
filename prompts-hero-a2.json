@@ -1,0 +1,29 @@
+{
+  "generator": "image_gen built-in",
+  "assets": [
+    {
+      "key": "imagem-home",
+      "file": "site/assets/a2/imagem-home.webp",
+      "purpose": "Imagem própria da Home, aplicada no convite final, independente dos frames da Hero.",
+      "prompt": "Use case: ads-marketing. Asset: wide cinematic website photograph, landscape 16:9. Scene: quiet paved road through the Brazilian semiarid countryside at dawn, low caatinga vegetation, distant rounded hills, warm ivory sunrise and cool charcoal shadows. Subject: a tasteful silver midsize sedan parked at a scenic turnout, rear three-quarter view on right half, no readable brand, vehicle proportionally realistic. Action: a moment of anticipation before a journey. Style: premium editorial automotive photography, realistic materials and reflections. Composition: wide horizontal, car and winding road right of center, generous dark negative space on left for HTML copy. Atmosphere: calm, freedom, possibilities, refined but accessible. No text, no watermark, no people, no collage."
+    },
+    {
+      "key": "imagem-estoque",
+      "file": "site/assets/a2/imagem-estoque.webp",
+      "purpose": "Imagem editorial da página de estoque, separada das fotos dos registros.",
+      "prompt": "Use case: photorealistic-natural. Asset: wide website photograph landscape 16:9. Subject: a small curated row of four everyday preowned vehicles: silver sedan, white compact SUV, graphite hatchback and white pickup, parked with orderly spacing. Scene: contemporary modest Brazilian car showroom with concrete floor, open glass facade and warm semiarid daylight. Action: vehicles ready to be explored. Style: editorial automotive photography, natural details. Colors: ivory, silver, charcoal, subtle blue reflections. Framing: architectural wide angle at eye level, cars clearly separated, realistic wheels. Atmosphere: choice, clarity, welcoming. No logos, text, legible license plates, watermark or collage."
+    },
+    {
+      "key": "frame-inicial",
+      "file": "site/assets/frame-inicial.jpg",
+      "purpose": "Referência inicial da futura geração do vídeo; prévia visual da Hero.",
+      "prompt": "Use case: ads-marketing. Asset: FIRST REFERENCE FRAME for an 8-second cinematic website hero video, landscape 16:9. Subject: a realistic silver unbranded midsize sedan with simple five-spoke wheels, tinted windows, consistent modern headlights. Scene: paved scenic turnout beside a winding asphalt road in Brazilian semiarid caatinga, distant low rounded mountains, sunrise from right. Action: car completely stationary, beginning of a gentle camera dolly-in. Style: high-end natural automotive commercial photograph. Composition: front-left three-quarter view, car entirely visible in lower right half at medium distance, wide road and dark open negative space to left for website title. Colors: charcoal shadows, warm champagne light, silver metal. Atmosphere: serene, anticipation of the road. No people, text, logos, watermark, distorted wheels or license plate lettering."
+    },
+    {
+      "key": "frame-final",
+      "file": "site/assets/frame-final.jpg",
+      "purpose": "Referência final da futura geração do vídeo, derivada do frame inicial com aproximação suave.",
+      "prompt": "Use case: precise-object-edit. This is the FINAL REFERENCE FRAME of the same 8-second website Hero shot. Edit the reference photograph to move the camera gently closer and a little to the right, a subtle 10 percent dolly-in ending with a slightly larger front-left three-quarter view of the SAME stationary silver sedan. Preserve exactly the sedan design, silver color, five-spoke wheels, headlights, window shape, proportions, landscape, road, sunrise, horizon and photographic style. Keep the complete car visible in right half and dark open space left for website copy. Continuous single-shot camera movement only, same time of day. Warm natural light, cinematic 16:9 landscape. No people, text, added logos or watermark."
+    }
+  ]
+}

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Login da Gestão — Rota Motores</title>
-  <meta name="description" content="Acesso restrito ao painel administrativo da Rota Motores.">
+  <title>Acesso à gestão — Rota Motores</title>
+  <meta name="description" content="Acesse a demonstração local da gestão de estoque da Rota Motores.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -31,8 +31,10 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="css/a2.css?v=a2-1">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
 
   <!-- Barra de Navegação Global Fixa -->
   <header class="global-nav">
@@ -69,17 +71,18 @@
     <a href="contato.html">Contato</a>
   </nav>
 
-  <main class="login-wrapper page-photo">
+  <main id="main-content" class="login-wrapper page-photo">
+    <figure class="login-art"><img src="assets/a2/imagem-login.webp" alt="Detalhe de grade e reflexos de um automóvel prata, gerado com IA" width="1672" height="941"><figcaption>Uma vitrine organizada.<br>Novos caminhos à vista.</figcaption></figure>
     <div class="login-card">
       <div style="text-align: center; margin-bottom: 32px;">
         <img src="assets/images/logo.svg" alt="" style="width: 48px; height: 48px; margin: 0 auto 16px;">
-        <h1 class="text-subheading" style="font-size: 26px; margin-bottom: 8px;">Painel de Gestão</h1>
+        <h1 class="text-subheading" style="font-size: 26px; margin-bottom: 8px;">O estoque começa por aqui.</h1>
         <p class="text-caption color-mid-gray">
-          Acesso restrito para administração do estoque e demonstração do CRUD.
+          Acesse o painel para organizar os veículos e manter a vitrine da demonstração atualizada.
         </p>
       </div>
 
-      <div id="login-erro" class="alert-notice alert-error" style="display: none;"></div>
+      <div id="login-erro" role="alert" class="alert-notice alert-error" style="display: none;"></div>
 
       <form id="form-login" novalidate>
         <div class="form-group">
@@ -94,7 +97,7 @@
 
         <div style="margin-top: 28px;">
           <button type="submit" class="btn-pill-primary" style="width: 100%;">
-            Entrar na Gestão
+            Entrar na gestão
           </button>
         </div>
       </form>
@@ -109,9 +112,9 @@
     </div>
   </main>
 
-  <script type="module" src="js/nav.mjs"></script>
+  <script type="module" src="js/nav.mjs?v=a2-1"></script>
   <script type="module">
-    import { fazerLogin, estaAutenticado } from "./js/auth.mjs";
+    import { fazerLogin, estaAutenticado } from "./js/auth.mjs?v=a2-1";
 
     // Se já estiver logado, redireciona direto para o painel
     if (estaAutenticado()) {

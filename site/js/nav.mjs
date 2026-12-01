@@ -2,7 +2,7 @@
  * Controle de Navegação e Responsividade — Rota Motores
  */
 
-import { estaAutenticado } from "./auth.mjs";
+import { estaAutenticado } from "./auth.mjs?v=a2-1";
 
 export function inicializarNavegacao() {
   const currentPath = window.location.pathname.split("/").pop() || "index.html";

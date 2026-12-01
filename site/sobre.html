@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sobre o Projeto — Rota Motores</title>
-  <meta name="description" content="Conheça a história e os fundamentos acadêmicos da Rota Motores, projeto desenvolvido para o IFPB Campus Sousa.">
+  <title>Sobre a Rota Motores — Projeto acadêmico</title>
+  <meta name="description" content="Conheça a proposta da Rota Motores, uma concessionária fictícia de seminovos criada como projeto acadêmico em Sousa, PB.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -30,8 +30,10 @@
       margin-top: var(--spacing-20);
     }
   </style>
+  <link rel="stylesheet" href="css/a2.css?v=a2-1">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
 
   <!-- Barra de Navegação Global Fixa -->
   <header class="global-nav">
@@ -70,21 +72,19 @@
     <a href="admin.html">Painel de Gestão</a>
   </nav>
 
-  <main>
+  <main id="main-content">
     <!-- Seção Topo / Hero Institucional (Faixa Branca) -->
-    <section class="section section-compact section-white page-photo text-center">
-      <div class="container-narrow">
-        <span class="section-eyebrow">Projeto Acadêmico IFPB Campus Sousa</span>
-        <h1 class="text-heading-lg" style="margin-bottom: 20px;">Uma vitrine para explorar</h1>
-        <p class="text-body color-mid-gray text-center" style="margin-bottom: 40px;">
-          Rota Motores é uma concessionária fictícia criada como projeto acadêmico da disciplina de Desenvolvimento de Aplicações Web, unindo catálogo moderno, ficha técnica e simulação de financiamento.
-        </p>
+    <section class="section section-compact section-white page-intro text-center">
+      <div class="container-narrow"><div class="intro-copy">
+        <span class="section-eyebrow">Conheça a Rota Motores</span>
+        <h1 class="text-heading-lg" style="margin-bottom: 20px;">Mais clareza para imaginar o próximo caminho.</h1>
+        <p class="text-body color-mid-gray text-center" style="margin-bottom: 40px;">A Rota Motores é uma concessionária fictícia de seminovos ambientada em Sousa, Paraíba. Esta vitrine foi criada para tornar a descoberta de veículos mais clara, visual e fácil de explorar.</p>
 
         <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
-          <a href="estoque.html" class="btn-pill-primary">Consultar estoque</a>
-          <a href="admin.html" class="btn-pill-ghost">Abrir painel de gestão</a>
+          <a href="estoque.html" class="btn-pill-primary">Explorar estoque</a>
+          <a href="admin.html" class="btn-pill-ghost">Acessar gestão</a>
         </div>
-      </div>
+      </div><figure class="page-image"><img src="assets/a2/imagem-sobre.webp" alt="Fachada de uma concessionária fictícia em paisagem do sertão, gerada com IA." width="1672" height="941"><figcaption>Cena ilustrativa gerada com IA.</figcaption></figure></div>
     </section>
 
     <!-- Seção Detalhes e Identidade (Faixa Canvas) -->
@@ -94,18 +94,18 @@
           
           <div class="card-showcase">
             <span class="section-eyebrow">Fundamentação</span>
-            <h2 class="text-heading-sm" style="margin-bottom: 16px;">Origem e Proposta</h2>
+            <h2 class="text-heading-sm" style="margin-bottom: 16px;">Uma escolha começa com informação</h2>
             <p class="text-body-sm color-deep-gray" style="line-height: 1.6; margin-bottom: 16px;">
-              O projeto atende ao Tema 9 (Concessionária / Loja de Automóveis) da lista de temas práticos do IFPB Campus Sousa. Inspirando-se no método de levantamento orientado a negócios didáticos, o ecossistema foi estruturado para demonstrar fluxos de navegação reais, independência de páginas e armazenamento reativo.
+              Reunimos imagens, preço e ficha técnica para que você possa comparar opções e explorar uma estimativa de parcelas em seu próprio ritmo.
             </p>
             <p class="text-body-sm color-mid-gray" style="line-height: 1.6;">
-              A proposta de valor é integrar filtro de estoque, ficha individual por ID e simulação de financiamento em uma experiência suave com persistência de dados no navegador.
+              Desenvolvido para a disciplina de Desenvolvimento de Aplicações Web do IFPB Campus Sousa, o projeto evolui na A2 com comunicação refinada, novas imagens e uma experiência visual mais consistente.
             </p>
           </div>
 
           <div class="card-showcase">
             <span class="section-eyebrow">Ficha Cadastral</span>
-            <h2 class="text-heading-sm" style="margin-bottom: 16px;">Dados da Matriz</h2>
+            <h2 class="text-heading-sm" style="margin-bottom: 16px;">Identidade fictícia da loja</h2>
             <ul class="company-facts">
               <li style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--color-cool-wash); padding-bottom: 8px;">
                 <span class="color-mid-gray">Nome Comercial:</span>
@@ -136,37 +136,13 @@
 
         </div>
 
-        <!-- Card de Demonstração Técnica -->
-        <div class="panel-surface">
-          <span class="section-eyebrow">Arquitetura Técnica</span>
-          <h2 class="text-heading-sm" style="margin-bottom: 16px;">Como esta aplicação funciona</h2>
-          <div class="grid-3" style="margin-top: 24px;">
-            <div>
-              <h3 class="text-subheading" style="font-size: 18px; margin-bottom: 8px;">1. Arquivos Estáticos</h3>
-              <p class="text-caption color-mid-gray" style="line-height: 1.5;">
-                Páginas HTML independentes servidas a partir da pasta <code>site/</code>, preparadas para publicação estática contínua (GitHub para Render).
-              </p>
-            </div>
-            <div>
-              <h3 class="text-subheading" style="font-size: 18px; margin-bottom: 8px;">2. IndexedDB Nativo</h3>
-              <p class="text-caption color-mid-gray" style="line-height: 1.5;">
-                Persistência local completa para veículos e uploads de fotos em Base64, preservando alterações após recarregar a aba ou fechar o navegador.
-              </p>
-            </div>
-            <div>
-              <h3 class="text-subheading" style="font-size: 18px; margin-bottom: 8px;">3. Design System Preciso</h3>
-              <p class="text-caption color-mid-gray" style="line-height: 1.5;">
-                Identidade visual orientada ao estilo Apple com cantos suaves de 28px, botões pílula, zero sombras e paleta monocromática com azul elétrico.
-              </p>
-            </div>
-          </div>
-        </div>
+<div class="panel-surface"><span class="section-eyebrow">No seu ritmo</span><h2 class="text-heading-sm" style="margin-bottom:20px">Como funciona a experiência.</h2><div class="grid-3"><div><h3 class="card-title">Explore</h3><p class="text-body-sm color-mid-gray">Compare o estoque e abra as fichas para conhecer os dados de cada veículo.</p></div><div><h3 class="card-title">Planeje</h3><p class="text-body-sm color-mid-gray">A simulação é acadêmica. O formulário de contato mostra uma prévia local da mensagem.</p></div><div><h3 class="card-title">Organize</h3><p class="text-body-sm color-mid-gray">Os registros e as imagens cadastrados na gestão ficam neste navegador.</p></div></div></div>
       </div>
     </section>
     <section id="creditos-fotos" class="section section-compact section-white">
       <div class="container">
         <h2 class="section-title">Créditos das fotos</h2>
-        <p class="section-desc">As fotos do showroom e do estoque inicial são ilustrativas. As imagens foram redimensionadas ou comprimidas para o site e podem aparecer recortadas conforme a tela.</p>
+        <p class="section-desc">As cenas editoriais das oito páginas e os dois frames da Hero foram gerados com IA. São ilustrativos, não representam uma loja real e não comprovam equipamentos dos veículos. As fotos de catálogo herdadas da A1 mantêm os créditos abaixo e podem aparecer recortadas conforme a tela.</p>
         <ul class="photo-credits-list text-caption">
           <li>Showroom Toyota AMLUX, por Mytho88. <a class="hairline-link" href="https://commons.wikimedia.org/wiki/File:AMLUX_02.jpg">Foto original</a> · <a class="hairline-link" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
           <li>Toyota Corolla Altis, por Poramin. <a class="hairline-link" href="https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Altis_Front_27082022.jpg">Foto original</a> · <a class="hairline-link" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
@@ -184,7 +160,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Rota Motores</div>
           <p class="text-caption color-mid-gray">
-            Concessionária fictícia de seminovos ambientada em Sousa, PB. Projeto acadêmico de Desenvolvimento de Aplicações Web.
+            Um próximo caminho começa com uma escolha bem informada. Concessionária fictícia em Sousa, PB.
           </p>
         </div>
 
@@ -223,6 +199,6 @@
     </div>
   </footer>
 
-  <script type="module" src="js/nav.mjs"></script>
+  <script type="module" src="js/nav.mjs?v=a2-1"></script>
 </body>
 </html>

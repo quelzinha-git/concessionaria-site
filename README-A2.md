@@ -1,0 +1,43 @@
+# Rota Motores — versão local da A2
+
+## Abrir para refinamento
+
+Os arquivos do site estão em `site/`. A implementação mantém HTML, CSS e JavaScript, sem etapa de build.
+
+Em um terminal aberto nesta pasta (`concessionaria-site`):
+
+```powershell
+python -m http.server 8001 --bind 127.0.0.1 --directory site
+```
+
+Abrir `http://127.0.0.1:8001/`. Se houver um servidor nessa porta, usar outra e alterar a URL. O endereço é local e não publica o projeto. Para parar o servidor, usar Ctrl+C no terminal.
+
+O armazenamento é específico da origem do navegador: outra porta, outro navegador ou janela privada têm um catálogo local separado. Não usar dados pessoais reais na demonstração. O login existente é demonstrativo; não representa autenticação de produção.
+
+## Arquivos da A2
+
+- `briefing-a2.md`: briefing revisado, escopo e critérios.
+- `conteudo-a2.md`: conteúdo refinado das oito páginas.
+- `imagens-a2.md`: dez prompts efetivamente usados, caminhos e finalidades.
+- `video-a2.md`: frames, prompt preparado, bloqueio de geração e instruções de integração.
+- `system-a2.md`: análise e decisões das seis referências de Design System.
+- `design-system-a2.md`: arquivo com o nome solicitado no guia, remetendo ao detalhamento.
+- `auditoria-a2.md`: testes executados, correções e limites da verificação.
+- `entrega-a2.md`: rascunho para o envio posterior.
+- `evidencias/a1/`: capturas do servidor original informado pelo usuário.
+- `evidencias/a2/`: capturas da nova interface em computador e simulação de celular.
+
+## Onde refinar
+
+- Estilos específicos da A2: `site/css/a2.css`, carregado após o CSS da base.
+- Home e seções: `site/index.html`.
+- Controle da Hero: `site/js/hero-a2.mjs`.
+- Ativação do MP4: `site/js/hero-config.mjs`.
+- Oito imagens novas: `site/assets/a2/`.
+- Dois frames: `site/assets/frame-inicial.jpg` e `site/assets/frame-final.jpg`.
+
+## Pendências para a avaliação
+
+O vídeo de aproximadamente oito segundos ainda não foi gerado. A transição dos dois frames é uma prévia e não satisfaz sozinha o requisito de sequência de vídeo controlada pela rolagem. O cadastro com foto, a prévia, a persistência, a edição, a remoção da imagem e a exclusão do registro temporário foram conferidos no navegador.
+
+Não foram criados repositório público, deploy ou envio ao Classroom. Conforme solicitado, o trabalho foi feito na pasta atual; a cópia `Projeto_A2` ficará para o envio. O código e as publicações remotas da A1 não foram alterados.

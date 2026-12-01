@@ -1,0 +1,47 @@
+{
+  "generator": "image_gen built-in",
+  "assets": [
+    {
+      "key": "veiculo",
+      "purpose": "Imagem editorial complementar da ficha do veículo, sem substituir a fotografia do registro.",
+      "prompt": "Use case: photorealistic-natural. Asset type: editorial website image for a fictional Brazilian preowned vehicle dealership detail page, landscape 16:9. Primary request: a close-up of the steering wheel, tactile stitched upholstery and tasteful brushed silver interior trim of a generic modern everyday sedan, no visible brand. Subject and action: stationary interior inviting the viewer to examine materials and comfort. Scene: parked car with soft Brazilian semiarid morning light through side glass. Style: natural premium automotive editorial photography with realistic texture, no exaggerated luxury. Composition: horizontal close-up, steering wheel offset to left, detail depth on right, no dashboard lettering readable. Colors and illumination: ivory highlights, charcoal upholstery, silver trim, warm soft light. Atmosphere: calm, considered choice, comfort. No people, text, logos, watermark, collage, readable numbers, deformed steering wheel.",
+      "source": "C:\\Users\\Faban\\.codex\\generated_images\\01a22da1-6c84-72a3-87b3-1cd40b190a65\\exec-a3ec2749-7eab-45b0-83c4-8d354963b5a6.png",
+      "file": "site/assets/a2/imagem-veiculo.webp"
+    },
+    {
+      "key": "financiamento",
+      "purpose": "Contextualizar planejamento da compra e simulação de parcelas.",
+      "prompt": "Use case: photorealistic-natural. Asset type: wide editorial website photograph, landscape 16:9, for the financing simulator of a fictional Brazilian car dealership. Subject: simple unbranded car keys on a warm ivory desk beside an open blank notebook, a pen and a closed neutral calculator with no readable display. Action: quiet moment of planning a vehicle purchase. Scene: contemporary modest office with a softly blurred silver car outside a glass wall. Style: realistic editorial still life, tangible paper and metal textures. Composition: wide horizontal, key and notebook arranged naturally in lower middle, restrained detail. Colors and illumination: warm ivory, silver and charcoal, soft natural morning light, no harsh glare. Atmosphere: thoughtful, clear, calm. No people, logos, text, writing, financial promises, readable numbers, watermark or collage.",
+      "source": "C:\\Users\\Faban\\.codex\\generated_images\\01a22da1-6c84-72a3-87b3-1cd40b190a65\\exec-0de1ce32-c5bd-412c-ba05-74f86ca5ed3d.png",
+      "file": "site/assets/a2/imagem-financiamento.webp"
+    },
+    {
+      "key": "sobre",
+      "purpose": "Construir identidade visual da concessionária fictícia sem alegar fotografia de estabelecimento real.",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape 16:9 editorial website photograph for the About page of a fictional car dealership in Sousa, Paraiba, Brazil. Subject: a modest contemporary single-story automotive showroom with a glass facade, light concrete, slender charcoal metal roof and two everyday silver and white vehicles parked at the entrance. Action: a welcoming quiet opening scene. Scene: Brazilian semiarid town setting, a few caatinga trees, low warm hills in the distance, clean ordinary pavement. Style: realistic architectural editorial photograph, accessible and refined, not a huge luxury complex. Composition: wide eye-level view with building and entry fully visible. Colors and illumination: ivory concrete, charcoal metal, silver cars, warm natural early morning light. Atmosphere: local, welcoming, uncomplicated. Fictional location. No people, signs, words, logos, readable license plates, watermark or collage.",
+      "source": "C:\\Users\\Faban\\.codex\\generated_images\\01a22da1-6c84-72a3-87b3-1cd40b190a65\\exec-f1484d93-cdb3-465a-b268-563488a3a4f7.png",
+      "file": "site/assets/a2/imagem-sobre.webp"
+    },
+    {
+      "key": "contato",
+      "purpose": "Apoiar a página de contato com uma cena acolhedora de atendimento.",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape 16:9 editorial website image for a fictional Brazilian automotive dealership contact page. Subject: a welcoming consultation area with one small light wood desk and two empty visitor chairs facing an empty advisor chair, a simple plant and a window with a softly blurred parked silver car outside. Action: space ready for a conversation, no people. Scene: modest contemporary showroom in a warm Brazilian semiarid setting. Style: natural interior editorial photography with realistic materials and restrained styling. Composition: horizontal at seated eye level, generous breathing room around desk. Colors and illumination: warm ivory walls, charcoal chair fabric, silver reflections, soft morning daylight with gentle shadows. Atmosphere: approachable, calm, attentive. No text, logos, screens with content, readable signage, watermarks or collage.",
+      "source": "C:\\Users\\Faban\\.codex\\generated_images\\01a22da1-6c84-72a3-87b3-1cd40b190a65\\exec-e14a31a8-fe7e-4873-b4de-a11b4fab0de1.png",
+      "file": "site/assets/a2/imagem-contato.webp"
+    },
+    {
+      "key": "login",
+      "purpose": "Imagem discreta para contextualizar a área de acesso à gestão.",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape 16:9 editorial automotive photograph used as a quiet visual on a dealership management login page. Subject: abstract close detail of a generic silver vehicle front grille and curved bodywork, subtle metallic reflections, no badge or identifiable brand. Action: static reflection study. Scene: calm contemporary showroom with ivory walls reflected in the surface. Style: premium realistic close-up product photography, natural metal texture. Composition: horizontal macro-like detail with a repeating grille rhythm and gently curved silver edge, generous quiet areas, uncluttered. Colors and illumination: charcoal grille, silver bodywork, warm ivory reflections, broad soft natural light. Atmosphere: orderly, focused, discreet. No people, words, numbers, logos, watermark, collage or distorted repeated elements.",
+      "source": "C:\\Users\\Faban\\.codex\\generated_images\\01a22da1-6c84-72a3-87b3-1cd40b190a65\\exec-c6312de3-ceea-4643-a3af-e3fa8ba7cc1b.png",
+      "file": "site/assets/a2/imagem-login.webp"
+    },
+    {
+      "key": "admin",
+      "purpose": "Contextualizar o painel de gestão e a organização do estoque.",
+      "prompt": "Use case: photorealistic-natural. Asset type: landscape 16:9 editorial website photograph for a fictional Brazilian dealership inventory management panel. Subject: a small orderly car lot containing six everyday preowned cars of different categories, neutral silver, white and graphite, parked in two neat rows with a clear central lane. Action: inventory organized and ready for management. Scene: modest contemporary showroom yard in the Brazilian semiarid region, clean concrete pavement, a low light building, a few drought-tolerant trees. Style: realistic operational architectural photograph, refined but accessible. Composition: elevated oblique viewpoint from one floor above, wide horizontal, vehicles separate with realistic proportions and wheels. Colors and illumination: ivory, charcoal and silver, warm soft morning light. Atmosphere: clear, practical, organized. No people, readable license plates, words, logos, watermark or collage.",
+      "source": "C:\\Users\\Faban\\.codex\\generated_images\\01a22da1-6c84-72a3-87b3-1cd40b190a65\\exec-0eaf66f8-a79b-4be4-bd89-bf45ec5ea949.png",
+      "file": "site/assets/a2/imagem-admin.webp"
+    }
+  ]
+}

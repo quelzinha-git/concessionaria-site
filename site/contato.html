@@ -3,14 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contato e Atendimento — Rota Motores</title>
-  <meta name="description" content="Demonstração do canal de atendimento da Rota Motores em Sousa, PB. Visualize sua mensagem diretamente na página.">
+  <title>Contato e atendimento — Rota Motores</title>
+  <meta name="description" content="Experimente o formulário de contato da Rota Motores e visualize uma prévia da mensagem na própria página.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/a2.css?v=a2-1">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
 
   <!-- Barra de Navegação Global Fixa -->
   <header class="global-nav">
@@ -49,16 +51,14 @@
     <a href="admin.html">Painel de Gestão</a>
   </nav>
 
-  <main>
+  <main id="main-content">
     <!-- Topo da Página (Faixa Branca) -->
-    <section class="section section-compact section-white page-photo">
-      <div class="container">
-        <span class="section-eyebrow">Atendimento Local</span>
-        <h1 class="text-heading" style="margin-bottom: 12px;">Como podemos ajudar?</h1>
-        <p class="text-body-sm color-mid-gray" style="max-width: 640px;">
-          Experimente o atendimento da concessionária em uma demonstração local. Envie uma mensagem e veja a prévia instantânea aqui mesmo.
-        </p>
-      </div>
+    <section class="section section-compact section-white page-intro">
+      <div class="container"><div class="intro-copy">
+        <span class="section-eyebrow">Vamos conversar sobre o próximo passo</span>
+        <h1 class="text-heading" style="margin-bottom: 12px;">Sua próxima escolha começa com uma boa conversa.</h1>
+        <p class="text-body-sm color-mid-gray" style="max-width: 640px;">Organize sua dúvida sobre um veículo ou uma simulação e veja como a mensagem ficaria. Este formulário é uma demonstração local.</p>
+      </div><figure class="page-image"><img src="assets/a2/imagem-contato.webp" alt="Espaço de atendimento com mesa e duas cadeiras, gerado com IA." width="1672" height="941"><figcaption>Cena ilustrativa gerada com IA.</figcaption></figure></div>
     </section>
 
     <!-- Seção de Canais e Formulário (Faixa Canvas) -->
@@ -68,7 +68,7 @@
           
           <!-- Formulário -->
           <div class="panel-surface">
-            <h2 class="text-subheading" style="margin-bottom: 24px;">Envie uma mensagem</h2>
+            <h2 class="text-subheading" style="margin-bottom: 24px;">Prepare sua mensagem.</h2>
 
             <form id="form-contato">
               <div class="form-group">
@@ -101,7 +101,7 @@
 
               <div class="form-group">
                 <label for="contato-mensagem" class="form-label">Mensagem</label>
-                <textarea id="contato-mensagem" class="form-textarea" placeholder="Descreva o que procura ou a sua dúvida..." required></textarea>
+                <textarea id="contato-mensagem" class="form-textarea" placeholder="Conte qual veículo chamou sua atenção ou o que gostaria de entender melhor." required></textarea>
               </div>
 
               <div style="margin-top: 24px;">
@@ -116,7 +116,7 @@
           <div>
             <!-- Canais Ilustrativos -->
             <div class="panel-surface" style="margin-bottom: var(--spacing-24);">
-              <h2 class="text-subheading" style="margin-bottom: 20px;">Canais da Loja</h2>
+              <h2 class="text-subheading" style="margin-bottom: 20px;">Informações ilustrativas.</h2>
 
               <div style="display: flex; flex-direction: column; gap: 16px; font-size: var(--text-body-sm);">
                 <div>
@@ -124,7 +124,7 @@
                   <strong>Sousa, Paraíba — Bairro Centro</strong>
                 </div>
                 <div>
-                  <div class="text-micro color-mid-gray" style="text-transform: uppercase;">Horário de Funcionamento</div>
+                  <div class="text-micro color-mid-gray" style="text-transform: uppercase;">Horário ilustrativo</div>
                   <div>Segunda a Sexta: 08:00 às 18:00</div>
                   <div>Sábados: 08:00 às 13:00</div>
                 </div>
@@ -133,7 +133,7 @@
                   <div class="color-blue">atendimento@rotamotores.example</div>
                 </div>
                 <div>
-                  <div class="text-micro color-mid-gray" style="text-transform: uppercase;">Rede Social</div>
+                  <div class="text-micro color-mid-gray" style="text-transform: uppercase;">Rede social ilustrativa</div>
                   <div class="color-blue">@rotamotores</div>
                 </div>
               </div>
@@ -158,7 +158,7 @@
               </p>
 
               <div class="alert-notice" style="margin-bottom: 0;">
-                Esta é uma prévia renderizada localmente na página para demonstração acadêmica. Nenhum dado foi enviado a servidores externos.
+                Esta é uma prévia local para demonstração acadêmica. A mensagem não foi enviada.
               </div>
             </div>
           </div>
@@ -175,7 +175,7 @@
         <div class="footer-brand">
           <div class="footer-brand-title">Rota Motores</div>
           <p class="text-caption color-mid-gray">
-            Concessionária fictícia de seminovos ambientada em Sousa, PB. Projeto acadêmico de Desenvolvimento de Aplicações Web.
+            Um próximo caminho começa com uma escolha bem informada. Concessionária fictícia em Sousa, PB.
           </p>
         </div>
 
@@ -214,7 +214,7 @@
     </div>
   </footer>
 
-  <script type="module" src="js/nav.mjs"></script>
+  <script type="module" src="js/nav.mjs?v=a2-1"></script>
   <script type="module">
     const form = document.getElementById("form-contato");
     const cardPrevia = document.getElementById("card-previa");

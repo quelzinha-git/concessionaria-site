@@ -3,7 +3,8 @@
  * Armazena registros de veículos e imagens no navegador.
  */
 
-import { FOTOS_PADRAO, VEICULOS_INICIAIS } from "../assets/dados.mjs";
+import { FOTOS_PADRAO, VEICULOS_INICIAIS } from "../assets/dados.mjs?v=a2-1";
+import { DESCRICOES_A1 } from "./conteudo-padrao-a2.mjs?v=a2-1";
 
 const DB_NAME = "RotaMotoresDB";
 const DB_VERSION = 1;
@@ -18,6 +19,7 @@ const FOTOS_PADRAO_ANTIGAS = new Map(
 function atualizarFotoPadrao(veiculo) {
   const foto = FOTOS_PADRAO_ANTIGAS.get(veiculo.imagemUrl);
   if (foto) veiculo.imagemUrl = foto;
+  if (Object.hasOwn(DESCRICOES_A1, veiculo.descricao)) veiculo.descricao = DESCRICOES_A1[veiculo.descricao];
   return veiculo;
 }
 
